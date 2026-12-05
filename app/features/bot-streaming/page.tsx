@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
 import PageClosing from '@/components/page/PageClosing'
@@ -10,13 +11,13 @@ export const metadata: Metadata = {
     title: 'Bot Streaming Chat — Real-Time AI Responses',
     description: 'Bot responses stream into chat bubbles as the AI writes them. Watch the answer take shape in real time, with tool calls and media arriving along the way.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Bot Streaming Chat — Real-Time AI Responses',
     description: 'Bot responses stream into chat bubbles as the AI writes them. Watch the answer take shape in real time, with tool calls and media arriving along the way.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

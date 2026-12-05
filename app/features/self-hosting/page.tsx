@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import SelfHostingPageContent from './SelfHostingContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Self-Hosting',
     description: 'Self-host the entire BAWES Universe stack on your own infrastructure with Docker Compose. Full control over your data, privacy, and performance.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Self-Hosting',
     description: 'Self-host the entire BAWES Universe stack on your own infrastructure with Docker Compose. Full control over your data, privacy, and performance.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import TeleportPageContent from './TeleportContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Teleport',
     description: 'Teleport between worlds and rooms via an area property. Set a destination on any zone: walk in and arrive somewhere else.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Teleport',
     description: 'Teleport between worlds and rooms via an area property. Set a destination on any zone: walk in and arrive somewhere else.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

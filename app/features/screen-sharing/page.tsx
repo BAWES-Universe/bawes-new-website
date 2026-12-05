@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import ScreenSharingPageContent from './ScreenSharingContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Screen Sharing',
     description: 'Share your screen with everyone in your conversation bubble. No separate app, no link to click, just a button.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Screen Sharing',
     description: 'Share your screen with everyone in your conversation bubble. No separate app, no link to click, just a button.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

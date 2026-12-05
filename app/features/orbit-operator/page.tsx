@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import OrbitOperatorPageContent from './OrbitOperatorContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Orbit Operator',
     description: 'Orbit Operator is the dashboard for your universe: manage universes, worlds and rooms, members and roles, and see who visits, all from one place.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Orbit Operator',
     description: 'Orbit Operator is the dashboard for your universe: manage universes, worlds and rooms, members and roles, and see who visits, all from one place.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

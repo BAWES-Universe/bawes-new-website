@@ -6,7 +6,7 @@ import TouchHoverHandler from '@/components/TouchHoverHandler'
 import Footer from '@/components/Footer'
 import PostHogProvider from '@/components/PostHogProvider'
 import PostHogPageView from '@/components/PostHogPageView'
-import { SITE_URL } from '@/lib/site'
+import { SITE_URL, SOCIAL_IMAGE } from '@/lib/site'
 
 /* Tells search engines who publishes this site and what it is. */
 const structuredData = {
@@ -47,13 +47,13 @@ export const metadata: Metadata = {
     description: 'Walk into a shared digital world. Proximity voice. AI agents with memory. Build anything in rooms that feel alive.',
     type: 'website',
     siteName: 'BAWES Universe',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'BAWES Universe — People and AI Living Together',
     description: 'Walk into a shared digital world. Proximity voice. AI agents with memory. Build anything in rooms that feel alive.',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

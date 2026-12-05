@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
 import PageClosing from '@/components/page/PageClosing'
@@ -10,13 +11,13 @@ export const metadata: Metadata = {
     title: 'Bot File Parsing — PDF, Word, Excel, Web Pages',
     description: 'Drop a PDF, Word doc, Excel spreadsheet, or paste a URL. Bots read the content and answer questions about it right in the chat.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Bot File Parsing — PDF, Word, Excel, Web Pages',
     description: 'Drop a PDF, Word doc, Excel spreadsheet, or paste a URL. Bots read the content and answer questions about it right in the chat.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 
