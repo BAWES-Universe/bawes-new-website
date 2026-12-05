@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import TechStackPageContent from './TechStackContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Technology Stack',
     description: 'TypeScript, Node.js, WebRTC, AI, and MCP: the open source technologies powering every BAWES Universe world.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Technology Stack',
     description: 'TypeScript, Node.js, WebRTC, AI, and MCP: the open source technologies powering every BAWES Universe world.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

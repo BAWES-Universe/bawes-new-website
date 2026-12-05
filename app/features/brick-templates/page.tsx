@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import BrickTemplatesPageContent from './BrickTemplatesContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Brick Templates',
     description: 'Brick templates in Universe: start a new Brick from a template someone shared, or share your own. Memory, chats, Apps and keys never travel with a template.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Brick Templates',
     description: 'Brick templates in Universe: start a new Brick from a template someone shared, or share your own. Memory, chats, Apps and keys never travel with a template.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

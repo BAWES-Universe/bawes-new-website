@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
 import PageClosing from '@/components/page/PageClosing'
@@ -10,13 +11,13 @@ export const metadata: Metadata = {
     title: 'Bot Tool Calling — MCP Integration',
     description: 'Bots interact with APIs and external tools through MCP. Generate images and video, research the web, and more, with approvals for anything that changes or sends.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Bot Tool Calling — MCP Integration',
     description: 'Bots interact with APIs and external tools through MCP. Generate images and video, research the web, and more, with approvals for anything that changes or sends.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

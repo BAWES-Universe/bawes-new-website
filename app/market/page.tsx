@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import MarketPageContent from './MarketContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Market',
     description: 'The BAWES Universe market — explore shops, services, and marketplaces inside shared spatial environments where transactions connect to the real world.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Market',
     description: 'The BAWES Universe market — explore shops, services, and marketplaces inside shared spatial environments where transactions connect to the real world.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

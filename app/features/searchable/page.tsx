@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import SearchablePageContent from './SearchableContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Searchable',
     description: 'Make areas and entities discoverable. Tag any zone or object as searchable so users can find it on the map and walk straight to it.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Searchable',
     description: 'Make areas and entities discoverable. Tag any zone or object as searchable so users can find it on the map and walk straight to it.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

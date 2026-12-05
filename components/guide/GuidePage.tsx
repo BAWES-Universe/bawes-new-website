@@ -3,11 +3,9 @@ import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
 import PageClosing from '@/components/page/PageClosing'
 import { GUIDE, guideBySlug } from '@/lib/guide'
-import { SITE_URL } from '@/lib/site'
+import { SITE_URL, SOCIAL_IMAGE } from '@/lib/site'
 import '@/components/home/home.css'
 import './guide.css'
-
-const SOCIAL_IMAGE = { url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }
 
 /** The title, description and social card of one guide page, from its entry in lib/guide.ts. */
 export function guideMetadata(slug: string): Metadata {
@@ -17,7 +15,7 @@ export function guideMetadata(slug: string): Metadata {
     title,
     description: page.description,
     openGraph: { title, description: page.description, type: 'article', images: [SOCIAL_IMAGE] },
-    twitter: { title, description: page.description, card: 'summary_large_image', images: [SOCIAL_IMAGE.url] },
+    twitter: { title, description: page.description, card: 'summary_large_image', images: [SOCIAL_IMAGE] },
   }
 }
 

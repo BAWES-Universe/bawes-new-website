@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
 import PageClosing from '@/components/page/PageClosing'
@@ -10,13 +11,13 @@ export const metadata: Metadata = {
     title: 'Bot Media Sending — Auto-Send Tool-Generated Images',
     description: 'When a bot calls a tool that returns media (images, video, files), the result is auto-sent to the user in the chat. No extra prompts, no manual steps.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Bot Media Sending — Auto-Send Tool-Generated Images',
     description: 'When a bot calls a tool that returns media (images, video, files), the result is auto-sent to the user in the chat. No extra prompts, no manual steps.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

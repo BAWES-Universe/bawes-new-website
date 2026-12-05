@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
 import PageClosing from '@/components/page/PageClosing'
 import { GUIDE } from '@/lib/guide'
-import { SITE_URL } from '@/lib/site'
+import { SITE_URL, SOCIAL_IMAGE } from '@/lib/site'
 import '@/components/home/home.css'
 import '@/components/guide/guide.css'
 
@@ -13,8 +13,8 @@ const DESCRIPTION = 'Short pages in plain words on what you can do in BAWES Univ
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  openGraph: { title: TITLE, description: DESCRIPTION, type: 'website', images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }] },
-  twitter: { title: TITLE, description: DESCRIPTION, card: 'summary_large_image', images: ['/images/enter-univ.png'] },
+  openGraph: { title: TITLE, description: DESCRIPTION, type: 'website', images: [SOCIAL_IMAGE] },
+  twitter: { title: TITLE, description: DESCRIPTION, card: 'summary_large_image', images: [SOCIAL_IMAGE] },
 }
 
 const FOR_BUILDERS = [

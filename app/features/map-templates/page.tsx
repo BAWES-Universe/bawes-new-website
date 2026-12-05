@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import MapTemplatesPageContent from './MapTemplatesContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Map Templates',
     description: 'Pre-built room layouts for common use cases, sorted by category. Create a room from a template in one step, then extend or customize it.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Map Templates',
     description: 'Pre-built room layouts for common use cases, sorted by category. Create a room from a template in one step, then extend or customize it.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

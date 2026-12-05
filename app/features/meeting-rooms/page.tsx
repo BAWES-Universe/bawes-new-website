@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import MeetingRoomsPageContent from './MeetingRoomsContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Meeting Rooms',
     description: 'Designate areas on the map as meeting rooms. Walk in to auto-join, with no invites and no links. Audio and video stream only to those inside.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Meeting Rooms',
     description: 'Designate areas on the map as meeting rooms. Walk in to auto-join, with no invites and no links. Audio and video stream only to those inside.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 

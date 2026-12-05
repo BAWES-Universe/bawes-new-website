@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import FollowPageContent from './FollowContent'
 
@@ -8,13 +9,13 @@ export const metadata: Metadata = {
     title: 'Follow',
     description: 'Ask the people in your conversation to follow you through the map. Perfect for tours, escorts, and staying together in crowded spaces.',
     type: 'website',
-    images: [{ url: '/images/enter-univ.png', width: 1200, height: 630, alt: 'BAWES Universe' }],
+    images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Follow',
     description: 'Ask the people in your conversation to follow you through the map. Perfect for tours, escorts, and staying together in crowded spaces.',
     card: 'summary_large_image',
-    images: ['/images/enter-univ.png'],
+    images: [SOCIAL_IMAGE],
   },
 }
 
