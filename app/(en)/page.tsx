@@ -47,11 +47,11 @@ const account = [
   { title: 'Your AI keys', desc: 'Add your own keys once and every resident you make can use them.' },
 ]
 
-const artifacts: { kind: string; colour?: string; thumb: 'app' | 'page' | 'doc' | 'draw'; tint: string; title: string; desc: string; by: string; avatar: AvatarId }[] = [
-  { kind: 'App', colour: '#93c5fd', thumb: 'app', tint: '#1a2147', title: 'Team trivia night', desc: 'Small working apps: a quiz, a tracker, a game, a calculator.', by: 'Noura', avatar: 'a' },
-  { kind: 'Page', thumb: 'page', tint: '#231a4d', title: 'Studio open day', desc: 'Pages people can visit: an invite, a portfolio, a menu.', by: 'Omar', avatar: 'j' },
-  { kind: 'Document', colour: '#34d399', thumb: 'doc', tint: '#12302f', title: 'Study plan, week 3', desc: 'Plans, notes, reports and guides you can keep editing.', by: 'Sara', avatar: 'd' },
-  { kind: 'Drawing', colour: '#fbbf24', thumb: 'draw', tint: '#2b1a38', title: 'Room poster', desc: 'Logos, diagrams and posters, drawn to order.', by: 'Yousef', avatar: 'g' },
+const artifacts: { label: string; colour?: string; thumb: 'app' | 'page' | 'doc' | 'draw'; tint: string; title: string; desc: string; by: string; avatar: AvatarId }[] = [
+  { label: 'App', colour: '#93c5fd', thumb: 'app', tint: '#1a2147', title: 'Team trivia night', desc: 'Small working apps: a quiz, a tracker, a game, a calculator.', by: 'Noura', avatar: 'a' },
+  { label: 'Page', thumb: 'page', tint: '#231a4d', title: 'Studio open day', desc: 'Pages people can visit: an invite, a portfolio, a menu.', by: 'Omar', avatar: 'j' },
+  { label: 'Document', colour: '#34d399', thumb: 'doc', tint: '#12302f', title: 'Study plan, week 3', desc: 'Plans, notes, reports and guides you can keep editing.', by: 'Sara', avatar: 'd' },
+  { label: 'Drawing', colour: '#fbbf24', thumb: 'draw', tint: '#2b1a38', title: 'Room poster', desc: 'Logos, diagrams and posters, drawn to order.', by: 'Yousef', avatar: 'g' },
 ]
 
 const appTiles = ['#93c5fd', '#fbbf24', '#f472b6', '#34d399', '#a78bfa', '#67e8f9']
@@ -299,7 +299,7 @@ export default function Home() {
               <div className={`uh-thumb uh-${a.thumb}`} style={vars({ '--t': a.tint })}>
                 {a.thumb === 'app' && appTiles.map((b) => <i key={b} style={vars({ '--b': b })} />)}
               </div>
-              <span className="uh-kind" style={a.colour ? vars({ '--k': a.colour }) : undefined}>{a.kind}</span>
+              <span className="uh-kind" style={a.colour ? vars({ '--k': a.colour }) : undefined}>{a.label}</span>
               <b>{a.title}</b>
               <p>{a.desc}</p>
               <div className="uh-by">
