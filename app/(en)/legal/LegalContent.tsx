@@ -67,7 +67,7 @@ export default function LegalPageContent() {
       </section>
 
       {/* Deep Dives Section */}
-      <section className="bg-surface-container/30 py-section-padding-v border-y border-purple overflow-hidden">
+      <section className="bg-surface-container/30 py-section-padding-v border-y border-border-purple overflow-hidden">
         <div className="max-w-container-max mx-auto px-gutter">
           <div className="flex items-end justify-between mb-12">
             <div>

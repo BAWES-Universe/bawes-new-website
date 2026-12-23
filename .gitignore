@@ -35,3 +35,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+
+# Arabic pages, written from the English ones before every build
+/app/(ar)/
+/components/ar/
+/lib/ar/

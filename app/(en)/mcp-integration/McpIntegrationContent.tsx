@@ -97,7 +97,7 @@ export default function McpIntegrationPageContent() {
               </div>
             </div>
           </div>
-          <div className="glass-card rounded-2xl p-6 border border-purple/20">
+          <div className="glass-card rounded-2xl p-6 border border-border-purple">
             <div className="flex items-center gap-2 mb-4 border-b border-divider pb-3">
               <span className="material-symbols-outlined text-primary">check_circle</span>
               <span className="text-sm font-semibold text-white">Test Connection</span>
@@ -204,7 +204,7 @@ Content-Type: application/json
 
       {/* Player Identification */}
       <section className="max-w-container-max mx-auto px-gutter py-section-padding-v">
-        <div className="glass-card rounded-2xl p-8 md:p-12 border border-purple/20">
+        <div className="glass-card rounded-2xl p-8 md:p-12 border border-border-purple">
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div className="space-y-6">
               <h2 className="font-headline-section text-headline-section text-on-surface">Player Identification</h2>
@@ -275,7 +275,7 @@ setInterval(refreshToolList, 3600000);`}</code></pre>
 
       {/* Example Server */}
       <section className="max-w-container-max mx-auto px-gutter py-section-padding-v">
-        <div className="glass-card rounded-2xl p-8 md:p-12 border border-purple/20">
+        <div className="glass-card rounded-2xl p-8 md:p-12 border border-border-purple">
           <h2 className="font-headline-section text-headline-section text-on-surface mb-4">Minimal MCP Server (Node.js)</h2>
           <p className="text-text-secondary mb-8">A complete, runnable example to get started with your own MCP server.</p>
           <div className="glass-card rounded-2xl overflow-hidden border border-purple-500/20">

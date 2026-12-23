@@ -4,11 +4,13 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/arabic/build.cjs && next build",
     "start": "next start",
     "lint": "next lint",
     "icons:generate": "node scripts/generate-icons.mjs",
-    "icons:verify": "node scripts/verify-icons.mjs"
+    "icons:verify": "node scripts/verify-icons.mjs",
+    "predev": "node scripts/arabic/build.cjs",
+    "check:arabic": "node scripts/arabic/build.cjs --check"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

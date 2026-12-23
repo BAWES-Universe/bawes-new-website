@@ -37,9 +37,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = findRoutes(path.join(process.cwd(), 'app'))
     .filter((r) => !REDIRECTED.has(r))
     .sort()
-  return routes.map((route) => ({
-    url: `${SITE_URL}${route === '/' ? '' : route}`,
-    changeFrequency: route === '/' ? 'weekly' : 'monthly',
-    priority: priorityOf(route),
-  }))
+  return routes.map((route) => {
+    // The Arabic pages under /ar are written by scripts/arabic/build.cjs before the build, so they are found too.
+    const english = route.replace(/^\/ar(?=\/|$)/, '') || '/'
+    const address = (r: string) => `${SITE_URL}${r === '/' ? '' : r}`
+    return {
+      url: address(route),
+      changeFrequency: english === '/' ? 'weekly' : 'monthly',
+      priority: priorityOf(english),
+      alternates: { languages: { en: address(english), ar: address(english === '/' ? '/ar' : `/ar${english}`) } },
+    }
+  })
 }

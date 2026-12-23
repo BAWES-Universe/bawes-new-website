@@ -1,0 +1,20 @@
+/* Right to left. Loaded by the Arabic pages only: scripts/arabic/build.cjs adds the import. */
+html[dir=rtl] body, html[dir=rtl] body *:not(.material-symbols-outlined) { font-family: 'IBM Plex Sans Arabic', Inter, sans-serif !important; letter-spacing: 0 !important; }
+[dir=rtl] .uh-h1 { line-height: 1.12; font-size: 100px; }
+[dir=rtl] .uh-h1 .uh-g { padding-bottom: .18em; }
+@media (max-width: 640px) { [dir=rtl] .uh-h1 { font-size: 60px; } }
+
+/* Arrows drawn by the stylesheet point the way the reader reads. */
+[dir=rtl] .uh-cap .uh-go::before { content: '← '; }
+[dir=rtl] .uh-loop-more::after { content: ' ←'; }
+
+/* A breadcrumb slash has room on both sides. */
+[dir=rtl] .uh-trail li + li::before { margin-right: 0; margin-left: 8px; }
+
+/* Pictures keep their direction. */
+[dir=rtl] .uh-tick, [dir=rtl] .uh-orbit, [dir=rtl] .uh-orbit-grid, [dir=rtl] .uh-rows, [dir=rtl] .uh-parade, [dir=rtl] .uh-loop-art { direction: ltr; }
+
+/* Addresses and code read left to right. */
+[dir=rtl] input[type=email] { direction: ltr; text-align: right; }
+[dir=rtl] pre, [dir=rtl] code { direction: ltr; text-align: left; }
+[dir=rtl] body pre, [dir=rtl] body pre *, [dir=rtl] body code, [dir=rtl] body code * { font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important; }

@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import LanguageLink from '@/components/LanguageLink'
 import Image from 'next/image'
 import { useState, useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -337,7 +338,7 @@ export default function Navigation() {
                 )
               ))}
 
-              <Link href="/ar" lang="ar" className="px-2 py-2 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/5 transition-all duration-200">عربي</Link>
+              <LanguageLink className="px-2 py-2 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/5 transition-all duration-200" />
 
               {/* Discord Button */}
               <a
@@ -357,7 +358,7 @@ export default function Navigation() {
 
             {/* Mobile: Discord + Hamburger */}
             <div className="xl:hidden flex items-center gap-2">
-              <Link href="/ar" lang="ar" className="hidden min-[360px]:flex items-center h-10 px-2 text-sm font-medium text-white/80">ع</Link>
+              <LanguageLink short className="hidden min-[360px]:flex items-center h-10 px-2 text-sm font-medium text-white/80" />
               <a
                 href="https://discord.gg/CXceJWnwNT"
                 target="_blank"
