@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import { Suspense } from 'react'
-import './globals.css'
+import '../globals.css'
 import Navigation from '@/components/Navigation'
 import TouchHoverHandler from '@/components/TouchHoverHandler'
 import Footer from '@/components/Footer'
