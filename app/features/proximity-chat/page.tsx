@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import ProximityChatPageContent from './ProximityChatContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/proximity-chat'),
   title: 'Proximity Chat',
   description: 'Proximity voice and video chat over WebRTC. Walk up to someone and a conversation starts, walk away and it ends. Powered by LiveKit.',
   openGraph: {

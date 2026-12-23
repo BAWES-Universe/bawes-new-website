@@ -1,3 +1,4 @@
+import { alternatesFor } from '@/lib/alternates'
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
@@ -11,6 +12,7 @@ const TITLE = 'The Universe Guide'
 const DESCRIPTION = 'Short pages in plain words on what you can do in BAWES Universe today: your first five minutes, Orbit, artifacts, Universe AI, voices, chats and your phone.'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/guide'),
   title: TITLE,
   description: DESCRIPTION,
   openGraph: { title: TITLE, description: DESCRIPTION, type: 'website', images: [SOCIAL_IMAGE] },

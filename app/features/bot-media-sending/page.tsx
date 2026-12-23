@@ -1,3 +1,4 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
@@ -5,6 +6,7 @@ import PageClosing from '@/components/page/PageClosing'
 import { PartBuilders, PartCards, PartRelated, PartSteps } from '@/components/page/PageParts'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/bot-media-sending'),
   title: 'Brick Media Sending — Auto-Send Tool-Generated Images',
   description: 'When a Brick calls a tool that returns media (images, video, files), the result is auto-sent to the user in the chat. No extra prompts, no manual steps.',
   openGraph: {

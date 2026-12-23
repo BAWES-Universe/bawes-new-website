@@ -7,36 +7,20 @@ import Button from '@/components/ui/Button'
 import PageHero from '@/components/page/PageHero'
 import PageClosing from '@/components/page/PageClosing'
 const features = [
-  { title: 'Proximity Chat', icon: 'spatial_audio', description: 'Walk up to someone and a voice and video conversation starts.' },
-  { title: 'Text Chat', icon: 'chat', description: 'Real-time text messaging between users and groups within your universe.' },
-  { title: 'Matrix Chat', icon: 'hub', description: 'Direct messages and chat rooms on the open Matrix protocol, with history that stays.' },
-  { title: 'Megaphone', icon: 'campaign', description: 'A stage and an audience area. People on the stage are heard by the whole audience.' },
-  { title: 'Meeting Rooms', icon: 'video_chat', description: 'Rooms where everyone inside talks together.' },
-  { title: 'Screen Sharing', icon: 'present_to_all', description: 'Share your screen with others in real-time during meetings.' },
-  { title: 'Broadcasting & Events', icon: 'podcasts', description: 'Stream live events and broadcasts to your entire community.' },
-  { title: 'Play Audio', icon: 'music_note', description: 'Play music and sounds in an area. They get quieter as you walk away.' },
-  { title: 'Follow', icon: 'group_work', description: 'Ask people to follow you and walk through the map together.' },
-  { title: 'Lock & Moderate', icon: 'verified_user', description: 'Lock a conversation or a room so nobody else can join.' },
-  { title: 'Emoji Reactions', icon: 'emoji_emotions', description: 'Express yourself with emoji reactions in chat and spatial spaces.' },
-  { title: 'Availability Status', icon: 'circle', description: 'Show your status: online, away, back in a moment, busy or do not disturb.' },
-  { title: 'User Directory', icon: 'group', description: 'Browse and connect with users across your universe.' },
+  { title: 'Proximity Chat', href: '/features/proximity-chat', icon: 'spatial_audio', description: 'Walk up to someone and a voice and video conversation starts.' },
+  { title: 'Text Chat', href: '/features/text-chat', icon: 'chat', description: 'Real-time text messaging between users and groups within your universe.' },
+  { title: 'Matrix Chat', href: '/features/matrix-chat', icon: 'hub', description: 'Direct messages and chat rooms on the open Matrix protocol, with history that stays.' },
+  { title: 'Megaphone', href: '/features/megaphone', icon: 'campaign', description: 'A stage and an audience area. People on the stage are heard by the whole audience.' },
+  { title: 'Meeting Rooms', href: '/features/meeting-rooms', icon: 'video_chat', description: 'Rooms where everyone inside talks together.' },
+  { title: 'Screen Sharing', href: '/features/screen-sharing', icon: 'present_to_all', description: 'Share your screen with others in real-time during meetings.' },
+  { title: 'Broadcasting & Events', href: '/features/broadcasting', icon: 'podcasts', description: 'Stream live events and broadcasts to your entire community.' },
+  { title: 'Play Audio', href: '/features/play-audio', icon: 'music_note', description: 'Play music and sounds in an area. They get quieter as you walk away.' },
+  { title: 'Follow', href: '/features/follow', icon: 'group_work', description: 'Ask people to follow you and walk through the map together.' },
+  { title: 'Lock & Moderate', href: '/features/lock-discuss', icon: 'verified_user', description: 'Lock a conversation or a room so nobody else can join.' },
+  { title: 'Emoji Reactions', href: '/features/emoji-reactions', icon: 'emoji_emotions', description: 'Express yourself with emoji reactions in chat and spatial spaces.' },
+  { title: 'Availability Status', href: '/features/availability-status', icon: 'circle', description: 'Show your status: online, away, back in a moment, busy or do not disturb.' },
+  { title: 'User Directory', href: '/features/user-directory', icon: 'group', description: 'Browse and connect with users across your universe.' },
 ]
-
-const featureSlugs: Record<string, string> = {
-  'Proximity Chat': '/features/proximity-chat',
-  'Text Chat': '/features/text-chat',
-  'Matrix Chat': '/features/matrix-chat',
-  'Megaphone': '/features/megaphone',
-  'Meeting Rooms': '/features/meeting-rooms',
-  'Screen Sharing': '/features/screen-sharing',
-  'Broadcasting & Events': '/features/broadcasting',
-  'Play Audio': '/features/play-audio',
-  'Follow': '/features/follow',
-  'Lock & Moderate': '/features/lock-discuss',
-  'Emoji Reactions': '/features/emoji-reactions',
-  'Availability Status': '/features/availability-status',
-  'User Directory': '/features/user-directory',
-}
 
 export default function CommunicationContent() {
   return (
@@ -59,7 +43,7 @@ export default function CommunicationContent() {
         <div className="max-w-7xl mx-auto">
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
             {features.map((feature, i) => (
-              <Link key={feature.title} href={featureSlugs[feature.title]} className="group">
+              <Link key={feature.title} href={feature.href} className="group">
               <motion.div
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}

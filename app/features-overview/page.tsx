@@ -1,3 +1,4 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next';
 import React from 'react';
@@ -8,6 +9,7 @@ import PageHero from '@/components/page/PageHero'
 import PageClosing from '@/components/page/PageClosing'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features-overview'),
   title: 'Features Overview — Everything Universe Can Do',
   description: 'Explore every feature in the BAWES Universe platform — Bricks, spatial world, MCP integration, communication, and more.',
   openGraph: {

@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import AppsPageContent from './AppsContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/apps'),
   title: 'Apps',
   description: 'Apps in Universe: connect email, calendar, GitHub and 2,100+ more to your Bricks. You choose what each one does right away and what it asks first.',
   openGraph: {

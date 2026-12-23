@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import ManifestoPageContent from './ManifestoContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/manifesto'),
   title: 'Manifesto',
   description: 'The BAWES Universe manifesto: we are not building an app, we are building a universe — a people-first environment that turns ideas into action.',
   openGraph: {

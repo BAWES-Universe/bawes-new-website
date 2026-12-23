@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import SelfHostingPageContent from './SelfHostingContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/self-hosting'),
   title: 'Self-Hosting',
   description: 'Self-host the entire BAWES Universe stack on your own infrastructure with Docker Compose. Full control over your data, privacy, and performance.',
   openGraph: {

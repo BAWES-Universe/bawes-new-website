@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import AvatarPlatformPageContent from './AvatarPlatformContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/avatar-platform'),
   title: 'Avatar Platform',
   description: 'The Avatar Platform powers cross-world identity. Your character, your name and your companion stay with you across every universe you visit.',
   openGraph: {

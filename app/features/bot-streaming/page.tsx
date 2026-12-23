@@ -1,3 +1,4 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
@@ -5,6 +6,7 @@ import PageClosing from '@/components/page/PageClosing'
 import { PartBuilders, PartCards, PartRelated, PartSteps } from '@/components/page/PageParts'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/bot-streaming'),
   title: 'Brick Streaming Chat — Real-Time AI Responses',
   description: 'Brick responses stream into chat bubbles as the AI writes them. Watch the answer take shape in real time, with tool calls and media arriving along the way.',
   openGraph: {

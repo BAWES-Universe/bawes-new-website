@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import ContactPageContent from './ContactContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/contact'),
   title: 'Contact Us',
   description: 'Get in touch with the BAWES team about Universe, partnerships, support, or hands-on help executing your project.',
   openGraph: {

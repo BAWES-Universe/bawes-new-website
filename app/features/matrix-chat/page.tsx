@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import MatrixChatPageContent from './MatrixChatContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/matrix-chat'),
   title: 'Matrix Chat',
   description: 'Matrix and Synapse integration for persistent chat history. Conversations survive between visits and stay in sync across rooms.',
   openGraph: {

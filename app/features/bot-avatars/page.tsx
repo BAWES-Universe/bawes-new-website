@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import BotAvatarsPageContent from './BotAvatarsContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/bot-avatars'),
   title: 'Brick Avatars',
   description: 'Give each Brick a visual appearance. A Brick wears an avatar like everyone else, so it looks like it belongs in your world, as a helper or a mascot.',
   openGraph: {

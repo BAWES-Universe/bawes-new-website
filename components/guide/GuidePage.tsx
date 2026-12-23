@@ -4,6 +4,7 @@ import PageHero from '@/components/page/PageHero'
 import PageClosing from '@/components/page/PageClosing'
 import { GUIDE, guideBySlug } from '@/lib/guide'
 import { SITE_URL, SOCIAL_IMAGE } from '@/lib/site'
+import { alternatesFor } from '@/lib/alternates'
 import '@/components/home/home.css'
 import './guide.css'
 
@@ -12,6 +13,7 @@ export function guideMetadata(slug: string): Metadata {
   const page = guideBySlug(slug)
   const title = `${page.name}: the Universe Guide`
   return {
+    alternates: alternatesFor(`/guide/${page.slug}`),
     title,
     description: page.description,
     openGraph: { title, description: page.description, type: 'article', images: [SOCIAL_IMAGE] },

@@ -6,22 +6,13 @@ import Section from '@/components/Section'
 import PageHero from '@/components/page/PageHero'
 import PageClosing from '@/components/page/PageClosing'
 const features = [
-  { title: 'Self-Hosting', icon: 'dns', description: 'Deploy and manage the entire platform on your own infrastructure.' },
-  { title: 'Admin API', icon: 'api', description: 'The REST API between the game and your member system.' },
-  { title: 'OIDC Auth', icon: 'vpn_key', description: 'Single sign-on via OpenID Connect with any identity provider.' },
-  { title: 'White Label', icon: 'palette', description: 'Your own domain, logos and colours when you host Universe yourself.' },
-  { title: 'Orbit', icon: 'space_dashboard', description: 'The dashboard for your universe: worlds, rooms, members, roles and visitors.' },
-  { title: 'Technology Stack', icon: 'layers', description: 'Built on proven open-source technologies — fully transparent and extensible.' },
+  { title: 'Self-Hosting', href: '/features/self-hosting', icon: 'dns', description: 'Deploy and manage the entire platform on your own infrastructure.' },
+  { title: 'Admin API', href: '/features/admin-api', icon: 'api', description: 'The REST API between the game and your member system.' },
+  { title: 'OIDC Auth', href: '/features/oidc-auth', icon: 'vpn_key', description: 'Single sign-on via OpenID Connect with any identity provider.' },
+  { title: 'White Label', href: '/features/white-label', icon: 'palette', description: 'Your own domain, logos and colours when you host Universe yourself.' },
+  { title: 'Orbit', href: '/features/orbit-operator', icon: 'space_dashboard', description: 'The dashboard for your universe: worlds, rooms, members, roles and visitors.' },
+  { title: 'Technology Stack', href: '/features/tech-stack', icon: 'layers', description: 'Built on proven open-source technologies — fully transparent and extensible.' },
 ]
-
-const featureSlugs: Record<string, string> = {
-  'Self-Hosting': '/features/self-hosting',
-  'Admin API': '/features/admin-api',
-  'OIDC Auth': '/features/oidc-auth',
-  'White Label': '/features/white-label',
-  'Orbit': '/features/orbit-operator',
-  'Technology Stack': '/features/tech-stack',
-}
 
 export default function PlatformContent() {
   return (
@@ -44,7 +35,7 @@ export default function PlatformContent() {
         <div className="max-w-7xl mx-auto">
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {features.map((feature, i) => (
-              <Link key={feature.title} href={featureSlugs[feature.title]} className="group">
+              <Link key={feature.title} href={feature.href} className="group">
               <motion.div
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}

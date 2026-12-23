@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import DevelopersPageContent from './DevelopersContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/developers'),
   title: 'Developer Hub',
   description: 'Resources for building on BAWES Universe — the technology stack, scripting API, MCP integration, self-hosting, open source, and admin tooling.',
   openGraph: {

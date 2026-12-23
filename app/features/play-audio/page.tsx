@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import PlayAudioPageContent from './PlayAudioContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/play-audio'),
   title: 'Play Audio',
   description: 'Configure areas to trigger audio files when someone walks in: entrance music, announcement chimes, or ambient atmosphere with distance-based volume.',
   openGraph: {

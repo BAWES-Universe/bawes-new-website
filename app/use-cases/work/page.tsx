@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import UseCaseWorkPageContent from './WorkContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/use-cases/work'),
   title: 'Universe for Work',
   description: 'Replace endless Slack threads and Zoom links with a spatial office. Walk into a room, see who is there, and start working with proximity chat, meeting rooms and Bricks.',
   openGraph: {

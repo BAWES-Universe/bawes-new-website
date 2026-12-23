@@ -1,8 +1,10 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import LegalPageContent from './LegalContent'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/legal'),
   title: 'Legal',
   description: 'Privacy policy, terms of service, and fair usage for BAWES Universe, in plain words.',
   openGraph: {

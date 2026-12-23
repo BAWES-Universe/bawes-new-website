@@ -1,9 +1,11 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import Section from '@/components/Section'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/privacy-policy'),
   title: 'Privacy Policy',
   description: 'Privacy Policy for BAWES Universe',
   openGraph: {

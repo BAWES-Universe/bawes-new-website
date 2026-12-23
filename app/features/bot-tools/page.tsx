@@ -1,3 +1,4 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
@@ -5,6 +6,7 @@ import PageClosing from '@/components/page/PageClosing'
 import { PartBuilders, PartCards, PartRelated, PartSteps } from '@/components/page/PageParts'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/bot-tools'),
   title: 'Brick Tool Calling — MCP Integration',
   description: 'Bricks interact with APIs and external tools through MCP. Generate images and video, research the web, and more, with approvals for anything that changes or sends.',
   openGraph: {

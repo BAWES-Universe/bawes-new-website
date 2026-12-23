@@ -1,3 +1,4 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
@@ -5,6 +6,7 @@ import PageClosing from '@/components/page/PageClosing'
 import { PartBuilders, PartCards, PartRelated, PartSteps } from '@/components/page/PageParts'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/bot-gallery'),
   title: 'Brick Gallery — Multi-Image Messages with Lightbox',
   description: 'Gallery messages display multiple images in a responsive grid with a full-screen lightbox, with keyboard navigation, swipe gestures and pinch to zoom.',
   openGraph: {

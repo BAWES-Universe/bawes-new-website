@@ -1,3 +1,4 @@
+import { alternatesFor } from '@/lib/alternates'
 import { SOCIAL_IMAGE } from '@/lib/site'
 import type { Metadata } from 'next'
 import PageHero from '@/components/page/PageHero'
@@ -5,6 +6,7 @@ import PageClosing from '@/components/page/PageClosing'
 import { PartBuilders, PartCards, PartRelated, PartSteps } from '@/components/page/PageParts'
 
 export const metadata: Metadata = {
+  alternates: alternatesFor('/features/bot-file-parsing'),
   title: 'Brick File Parsing — PDF, Word, Excel, Web Pages',
   description: 'Drop a PDF, Word doc, Excel spreadsheet, or paste a URL. Bricks read the content and answer questions about it right in the chat.',
   openGraph: {

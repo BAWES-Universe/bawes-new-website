@@ -7,6 +7,7 @@ import Footer from '@/components/Footer'
 import PostHogProvider from '@/components/PostHogProvider'
 import PostHogPageView from '@/components/PostHogPageView'
 import { SITE_URL, SOCIAL_IMAGE } from '@/lib/site'
+import { alternatesFor } from '@/lib/alternates'
 
 /* Tells search engines who publishes this site and what it is. */
 const structuredData = {
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
   /* Every relative link in page metadata (social card images, canonical links) is resolved against this. */
   metadataBase: new URL(SITE_URL),
   /* Each page names itself as the one true address for its content. */
-  alternates: { canonical: './' },
+  alternates: alternatesFor('/'),
   title: {
     default: 'BAWES Universe — People and AI Living Together',
     template: '%s | BAWES Universe',
