@@ -53,6 +53,15 @@ npm run build
 npm start
 ```
 
+## 🌍 Arabic
+
+Every page also lives under `/ar`, right to left. Edit the English page only: `scripts/arabic/build.cjs` writes the Arabic copy before each build, with the words from `i18n/ar.json` (styles in `i18n/arabic.css`). The written files are not kept in git.
+
+- `npm run check:arabic` lists every English line that has no Arabic yet. Run it after changing any text.
+- A line without Arabic stays in English on the Arabic page, so the build does not break.
+- In `i18n/ar.json`, `shared` is the Arabic for a line everywhere; `files` overrides it for one file when the same English word means something else there.
+- `npm run dev` writes the Arabic pages once when it starts. After editing English, run `node scripts/arabic/build.cjs` to refresh them.
+
 ## 📁 Project Structure
 
 ```

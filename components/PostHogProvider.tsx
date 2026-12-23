@@ -31,7 +31,7 @@ export default function PostHogProvider({ children }: { children: React.ReactNod
 
       // Session recording — full user sessions
       session_recording: {
-        maskAllInputs: false,
+        maskAllInputs: true,
         maskInputOptions: {
           password: true,
         },
@@ -40,6 +40,9 @@ export default function PostHogProvider({ children }: { children: React.ReactNod
       },
 
       loaded: (ph) => {
+        // A browser the game once identified by email starts again as an anonymous one: the two share a cookie,
+        // and every event would carry that address. Past events stay as they are.
+        if (ph.get_distinct_id()?.includes('@')) ph.reset()
         ph.register({ site_section: 'landing' })
       },
     })

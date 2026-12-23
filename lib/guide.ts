@@ -67,7 +67,7 @@ export const GUIDE: GuidePage[] = [
         heading: 'Meet the residents',
         text: [
           'AI residents stand in the rooms like everyone else. Walk up to one and talk. It answers in the chat, and some answer out loud.',
-          'Inside Universe the buttons call them bots. It is the same thing.',
+          'A Brick is a resident of your Universe.',
         ],
       },
       {
@@ -181,7 +181,7 @@ export const GUIDE: GuidePage[] = [
         heading: 'Ask your Brick',
         steps: [
           'Open your chat with your Brick.',
-          'Say what the helper is for: “make me a bot that keeps my mum’s recipes”.',
+          'Say what the helper is for: “make me a Brick that keeps my mum’s recipes”.',
           'Your Brick makes it and gives you a link to its chat. It is in Chats from then on.',
         ],
         note: 'If you only say “make me another Brick”, it asks one short question first: what job should it do?',
@@ -253,7 +253,7 @@ export const GUIDE: GuidePage[] = [
   {
     slug: 'apps',
     name: 'Apps',
-    description: 'Connect email, calendar, GitHub and 1,700+ more Apps, choose which of your Bricks can use each one, and decide what they do right away and what they ask first.',
+    description: 'Connect email, calendar, GitHub and 2,100+ more Apps, choose which of your Bricks can use each one, and decide what they do right away and what they ask first.',
     title: ['Connect', 'your Apps'],
     lead: 'Connect an App once. Then choose which of your Bricks can use it, and what each one may do with it.',
     scene: 'desks',
@@ -288,14 +288,14 @@ export const GUIDE: GuidePage[] = [
       {
         heading: 'Share an App with a universe',
         points: [
-          'Lend an App to a universe where you manage bots, and choose what bots there may do. Its key is never shown to anyone there, and you can take it back any time.',
+          'Lend an App to a universe where you manage Bricks, and choose what Bricks there may do. Its key is never shown to anyone there, and you can take it back any time.',
           'A universe can also have Apps of its own, signed in with the team’s account. They stay when someone leaves.',
           'Let people who chat with your Brick ask for the jobs you pick. Nothing else of the App can be reached.',
         ],
       },
       {
         heading: 'Disconnect',
-        text: ['Disconnect an App and every Brick and bot stops using it at once, also in a chat that is already open. Nothing in the App itself is deleted.'],
+        text: ['Disconnect an App and every Brick stops using it at once, also in a chat that is already open. Nothing in the App itself is deleted.'],
       },
     ],
   },
@@ -431,7 +431,7 @@ export const GUIDE: GuidePage[] = [
       {
         heading: 'Make one public',
         steps: ['Open the artifact and press Share.', 'Under Who can open it, choose Public.', 'Switch on Feature on your page to pin it to the top.'],
-        note: 'Only you can make your artifact public. A bot never can. While it is public, only you can ask a bot to change it.',
+        note: 'Only you can make your artifact public. A Brick never can. While it is public, only you can ask a Brick to change it.',
       },
       {
         heading: 'Your page',
