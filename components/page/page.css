@@ -85,8 +85,8 @@
 
 /* steps, side by side */
 .uh-bsteps { counter-reset: uh-bstep; list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.uh-bsteps li { counter-increment: uh-bstep; position: relative; padding: 22px 22px 22px 70px; border-radius: 20px; border: 1px solid var(--uh-line); background: linear-gradient(180deg, rgba(139, 92, 246, 0.08), rgba(255, 255, 255, 0.02)); }
-.uh-bsteps li::before { content: counter(uh-bstep); position: absolute; left: 22px; top: 22px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-size: 15px; font-weight: 700; color: #fff; background: var(--uh-grad-cta); }
+.uh-bsteps li { counter-increment: uh-bstep; position: relative; padding: 22px; padding-inline-start: 70px; border-radius: 20px; border: 1px solid var(--uh-line); background: linear-gradient(180deg, rgba(139, 92, 246, 0.08), rgba(255, 255, 255, 0.02)); }
+.uh-bsteps li::before { content: counter(uh-bstep); position: absolute; inset-inline-start: 22px; top: 22px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-size: 15px; font-weight: 700; color: #fff; background: var(--uh-grad-cta); }
 .uh-bsteps b { display: block; font-family: var(--uh-display); font-size: 18px; font-weight: 700; color: #fff; }
 .uh-bsteps p { font-size: 14.5px; line-height: 1.6; color: var(--uh-muted); margin: 6px 0 0; }
 

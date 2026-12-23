@@ -51,7 +51,7 @@ export default function TermsOfUse() {
               <p>
                 Permission is granted to temporarily access the materials on BAWES Universe for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:
               </p>
-              <ul className="list-disc pl-6 space-y-2 mt-4">
+              <ul className="list-disc ps-6 space-y-2 mt-4">
                 <li>modify or copy the materials</li>
                 <li>use the materials for any commercial purpose or for any public display</li>
                 <li>attempt to reverse engineer any software contained on BAWES Universe</li>

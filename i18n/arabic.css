@@ -12,7 +12,7 @@ html[dir=rtl] body, html[dir=rtl] body *:not(.material-symbols-outlined) { font-
 [dir=rtl] .uh-trail li + li::before { margin-right: 0; margin-left: 8px; }
 
 /* Pictures keep their direction. */
-[dir=rtl] .uh-tick, [dir=rtl] .uh-orbit, [dir=rtl] .uh-orbit-grid, [dir=rtl] .uh-rows, [dir=rtl] .uh-parade, [dir=rtl] .uh-loop-art { direction: ltr; }
+[dir=rtl] .uh-tick, [dir=rtl] .uh-orbit, [dir=rtl] .uh-parade, [dir=rtl] .uh-loop-art { direction: ltr; }
 
 /* Addresses and code read left to right. */
 [dir=rtl] input[type=email] { direction: ltr; text-align: right; }

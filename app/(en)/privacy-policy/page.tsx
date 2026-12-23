@@ -49,7 +49,7 @@ export default function PrivacyPolicy() {
             <section>
               <h2 className="text-2xl font-semibold text-white mb-4">2. How We Use Your Information</h2>
               <p>We use the information we collect to:</p>
-              <ul className="list-disc pl-6 space-y-2 mt-4">
+              <ul className="list-disc ps-6 space-y-2 mt-4">
                 <li>Respond to your inquiries and provide customer support</li>
                 <li>Send you updates and communications about our services</li>
                 <li>Improve our website and services</li>

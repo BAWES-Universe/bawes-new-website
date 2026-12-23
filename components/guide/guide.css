@@ -12,19 +12,19 @@
 .uh-gsec p { font-size: 16.5px; line-height: 1.7; color: rgba(255, 255, 255, 0.72); max-width: 41em; margin: 10px 0 0; }
 
 .uh-gsteps { counter-reset: uh-gstep; list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; max-width: 44em; }
-.uh-gsteps li { counter-increment: uh-gstep; position: relative; padding: 14px 18px 14px 58px; border-radius: 16px; border: 1px solid var(--uh-line); background: rgba(255, 255, 255, 0.03); font-size: 15.5px; line-height: 1.6; color: rgba(255, 255, 255, 0.82); }
-.uh-gsteps li::before { content: counter(uh-gstep); position: absolute; left: 16px; top: 13px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 700; color: #fff; background: var(--uh-grad-cta); }
+.uh-gsteps li { counter-increment: uh-gstep; position: relative; padding-block: 14px; padding-inline: 58px 18px; border-radius: 16px; border: 1px solid var(--uh-line); background: rgba(255, 255, 255, 0.03); font-size: 15.5px; line-height: 1.6; color: rgba(255, 255, 255, 0.82); }
+.uh-gsteps li::before { content: counter(uh-gstep); position: absolute; inset-inline-start: 16px; top: 13px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 700; color: #fff; background: var(--uh-grad-cta); }
 
 .uh-gpoints { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 9px; max-width: 44em; }
-.uh-gpoints li { position: relative; padding-left: 24px; font-size: 15.5px; line-height: 1.6; color: rgba(255, 255, 255, 0.78); }
-.uh-gpoints li::before { content: ''; position: absolute; left: 4px; top: 0.62em; width: 8px; height: 8px; border-radius: 2px; background: var(--uh-purple); }
+.uh-gpoints li { position: relative; padding-inline-start: 24px; font-size: 15.5px; line-height: 1.6; color: rgba(255, 255, 255, 0.78); }
+.uh-gpoints li::before { content: ''; position: absolute; inset-inline-start: 4px; top: 0.62em; width: 8px; height: 8px; border-radius: 2px; background: var(--uh-purple); }
 
 .uh-gnames { margin-top: 20px; max-width: 46em; }
 .uh-gnames h3 { font-size: 11.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--uh-faint); margin: 0 0 10px; }
 .uh-gnames ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .uh-gnames li { padding: 5px 12px; border-radius: 100px; border: 1px solid var(--uh-line); background: rgba(255, 255, 255, 0.05); font-size: 13.5px; font-weight: 600; color: rgba(255, 255, 255, 0.85); }
 
-.uh-gnote { margin: 18px 0 0; max-width: 44em; padding: 12px 16px; border-left: 3px solid var(--uh-purple); border-radius: 0 12px 12px 0; background: rgba(139, 92, 246, 0.09); font-size: 14.5px; line-height: 1.6; color: rgba(255, 255, 255, 0.72); }
+.uh-gnote { margin: 18px 0 0; max-width: 44em; padding: 12px 16px; border-inline-start: 3px solid var(--uh-purple); border-start-end-radius: 12px; border-end-end-radius: 12px; background: rgba(139, 92, 246, 0.09); font-size: 14.5px; line-height: 1.6; color: rgba(255, 255, 255, 0.72); }
 
 /* the list of all guide pages, beside the text */
 .uh-gside { position: sticky; top: 96px; padding: 18px 14px 14px; border-radius: 20px; border: 1px solid var(--uh-line); background: rgba(255, 255, 255, 0.025); }
