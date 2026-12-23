@@ -14,10 +14,7 @@ export default function LegalPageContent() {
         crumbs={[{ label: 'About', href: '/about' }]}
         here="Legal"
         title={<><span className="text-gradient-accent">Transparency</span> by default</>}
-        lead={<>Privacy policy, terms of service, and fair usage. We believe in clear, honest legal terms for the decentralized future.</>}
-        detail={[
-          <>GDPR Compliant · Open Source</>,
-        ]}
+        lead={<>What we keep, the rules of the place, and what is free. In plain words.</>}
         scene="desks"
         noEnter
         source="page_legal"
@@ -32,8 +29,9 @@ export default function LegalPageContent() {
             </div>
             <h3 className="font-headline-card text-headline-card mb-4">Privacy</h3>
             <p className="font-body-md text-body-md text-text-secondary leading-relaxed">
-              We collect minimal data. Your identity is your own. We don&apos;t track your movements between worlds, and we don&apos;t sell your data to anyone. <strong>Decentralized by design</strong>, ensuring that your digital footprint remains exclusively yours.
+              We keep your account, your messages and files, what you make, and a record of the rooms you visit. When a Brick works for you, the AI and Apps it uses receive what the job needs. You can ask a Brick to forget what it remembers about you. We don&apos;t sell your data.
             </p>
+            <Link href="/privacy-policy" className="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-purple-300 hover:text-white">Privacy policy<span className="material-symbols-outlined text-[18px]">arrow_forward</span></Link>
           </div>
           <div className="glass-card p-card-padding rounded-2xl group">
             <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6 border border-primary/20 group-hover:bg-primary/20 transition-colors">
@@ -41,8 +39,9 @@ export default function LegalPageContent() {
             </div>
             <h3 className="font-headline-card text-headline-card mb-4">Terms</h3>
             <p className="font-body-md text-body-md text-text-secondary leading-relaxed">
-              Fair use and acceptable use policies. Respect the space, the bots, and the people. No malicious scraping or service disruption. We maintain a zero-tolerance policy towards harassment and exploitation within the BAWES Universe.
+              Respect the place, the people and the residents. No harassment, no exploitation, no scraping, and no breaking things for others.
             </p>
+            <Link href="/terms-of-use" className="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-purple-300 hover:text-white">Terms of use<span className="material-symbols-outlined text-[18px]">arrow_forward</span></Link>
           </div>
           <div className="glass-card p-card-padding rounded-2xl group">
             <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6 border border-primary/20 group-hover:bg-primary/20 transition-colors">
@@ -50,8 +49,9 @@ export default function LegalPageContent() {
             </div>
             <h3 className="font-headline-card text-headline-card mb-4">Open Source</h3>
             <p className="font-body-md text-body-md text-text-secondary leading-relaxed">
-              Built for the future. Universe is <strong>open source</strong>. We believe in open standards and the power of collective innovation. Our code is transparent, auditable, and ready for the community to expand upon.
+              Universe is <strong>open source</strong>. The code is on GitHub for anyone to read, run and help improve.
             </p>
+            <Link href="/open-source" className="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-purple-300 hover:text-white">Open source<span className="material-symbols-outlined text-[18px]">arrow_forward</span></Link>
           </div>
           <div className="glass-card p-card-padding rounded-2xl group">
             <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6 border border-primary/20 group-hover:bg-primary/20 transition-colors">
@@ -59,8 +59,9 @@ export default function LegalPageContent() {
             </div>
             <h3 className="font-headline-card text-headline-card mb-4">Fair Usage</h3>
             <p className="font-body-md text-body-md text-text-secondary leading-relaxed">
-              The free tier includes your first world and basic bot integrations. Usage-based pricing for AI-intensive agents and high-bandwidth server-heavy environments. Fair for creators, fair for us. We ensure sustainable scaling for all architects.
+              Start free on Universe AI. Add your own AI keys and your residents run on them. Want more? Talk to us and we set it up with you.
             </p>
+            <Link href="/contact" className="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-purple-300 hover:text-white">Talk to us<span className="material-symbols-outlined text-[18px]">arrow_forward</span></Link>
           </div>
         </div>
       </section>

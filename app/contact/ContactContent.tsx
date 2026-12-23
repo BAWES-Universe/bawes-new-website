@@ -4,6 +4,15 @@
 
 import React from 'react';
 import PageHero from '@/components/page/PageHero'
+
+/** Opens the visitor's own email with everything they typed, addressed to us. */
+function openAsEmail(e: React.FormEvent<HTMLFormElement>) {
+  e.preventDefault()
+  const f = new FormData(e.currentTarget)
+  const body = [f.get('message'), f.get('details'), `${f.get('name')}, ${f.get('email')}`].filter(Boolean).join('\n\n')
+  window.location.href = `mailto:contact@bawes.net?subject=${encodeURIComponent('Hello from bawes.net')}&body=${encodeURIComponent(body)}`
+}
+
 export default function ContactPageContent() {
   return (
     <main className="pt-20 pb-section-padding-v max-w-container-max mx-auto px-margin-mobile md:px-gutter">
@@ -23,7 +32,7 @@ export default function ContactPageContent() {
         {/* Main Form Card */}
         <div className="lg:col-span-2 glass-card rounded-2xl p-8 md:p-12">
           <h2 className="font-headline-section text-headline-section mb-12">Get in touch</h2>
-          <form className="space-y-8" action="/contact" method="POST">
+          <form className="space-y-8" onSubmit={openAsEmail}>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="space-y-2">
                 <label htmlFor="name" className="font-label-navigation text-label-navigation text-text-secondary px-1">Your name</label>
@@ -44,7 +53,7 @@ export default function ContactPageContent() {
             </div>
             <div className="pt-4 flex flex-col md:flex-row items-center justify-between gap-6">
             <button type="submit" className="bg-gradient-to-r from-[#a078ff] to-[#d0bcff] text-on-primary-container px-12 py-4 rounded-full font-bold text-lg active:scale-95 transition-transform w-full md:w-auto shadow-lg">
-                Send message
+                Send by email
               </button>
               <div className="flex items-center gap-4 text-text-secondary">
                 <span className="text-caption font-caption">Prefer to connect another way?</span>
@@ -54,6 +63,7 @@ export default function ContactPageContent() {
                 </a>
               </div>
             </div>
+            <p className="text-text-secondary font-body-md">Your email opens with this message ready to send. Or write to us at <a href="mailto:contact@bawes.net" className="text-white font-semibold underline underline-offset-4">contact@bawes.net</a>.</p>
           </form>
         </div>
 
@@ -65,7 +75,7 @@ export default function ContactPageContent() {
               <h3 className="font-headline-card text-on-surface">Already in Universe?</h3>
             </div>
             <p className="text-text-secondary mb-8 font-body-md">
-              Our bots and team members are on Universe daily. If you&apos;re already in a universe, just ask a bot for help or look for a team member. We&apos;re happy to assist with anything — setup, custom use cases, deployment, or just a chat.
+              Our residents and team are in Universe daily. If you&apos;re already inside, ask a resident for help or look for a team member. We&apos;re happy to assist with anything — setup, custom use cases, deployment, or just a chat.
             </p>
             <a href="https://universe.bawes.net" target="_blank" rel="noopener noreferrer" className="w-full bg-gradient-to-r from-[#a078ff] to-[#d0bcff] text-on-primary-container px-6 py-3 rounded-full font-bold active:scale-95 transition-transform shadow-lg inline-block text-center">
               Enter the Universe

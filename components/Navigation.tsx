@@ -28,7 +28,7 @@ const dropdowns: NavDropdown[] = [
       { label: 'Brick templates', href: '/features/brick-templates', description: 'Start from a Brick someone shared' },
       { label: 'Goals and tasks', href: '/features/goals-and-tasks', description: 'It keeps working while you are away' },
       { label: 'A computer for your Brick', href: '/features/brick-computer', description: 'For the jobs no App can do' },
-      { label: 'Apps', href: '/features/apps', description: '1,700+ Apps your Bricks can use' },
+      { label: 'Apps', href: '/features/apps', description: '2,100+ Apps your Bricks can use' },
       { label: 'Artifacts', href: '/features/artifacts', description: 'Apps, pages, documents, drawings' },
       { label: 'Community', href: '/features/artifact-community', description: 'See what people made' },
       { label: 'Quests', href: '/features/quests', description: 'Little tours, led by your Brick' },
@@ -205,7 +205,7 @@ export default function Navigation() {
                 height={71}
                 priority
                 unoptimized
-                className="h-8 min-[400px]:h-10 xl:h-8 w-auto"
+                className="h-7 min-[400px]:h-9 xl:h-7 2xl:h-8 w-auto"
               />
             </Link>
 
@@ -216,7 +216,7 @@ export default function Navigation() {
                 <Link
                   key={link.label}
                   href={link.href}
-                  className="flex items-center gap-1.5 px-2.5 py-2 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/5 transition-all duration-200 whitespace-nowrap"
+                  className="flex items-center gap-1.5 px-2 py-2 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/5 transition-all duration-200 whitespace-nowrap"
                 >
                   {link.label}
                 </Link>
@@ -231,7 +231,7 @@ export default function Navigation() {
                   onMouseLeave={handleMouseLeave}
                 >
                   <div
-                    className={`flex items-center gap-0 px-2.5 py-2 rounded-lg text-sm font-medium transition-all duration-200 whitespace-nowrap ${
+                    className={`flex items-center gap-0 px-2 py-2 rounded-lg text-sm font-medium transition-all duration-200 whitespace-nowrap ${
                       openDropdown === dd.label
                         ? 'text-white bg-white/10'
                         : 'text-white/70 hover:text-white hover:bg-white/5'
@@ -322,7 +322,7 @@ export default function Navigation() {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-2.5 py-2 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/5 transition-all duration-200"
+                    className="px-2 py-2 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/5 transition-all duration-200"
                   >
                     {link.label}
                   </a>
@@ -330,12 +330,14 @@ export default function Navigation() {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className="px-2.5 py-2 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/5 transition-all duration-200"
+                    className="px-2 py-2 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/5 transition-all duration-200"
                   >
                     {link.label}
                   </Link>
                 )
               ))}
+
+              <Link href="/ar" lang="ar" className="px-2 py-2 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/5 transition-all duration-200">عربي</Link>
 
               {/* Discord Button */}
               <a
@@ -355,6 +357,7 @@ export default function Navigation() {
 
             {/* Mobile: Discord + Hamburger */}
             <div className="xl:hidden flex items-center gap-2">
+              <Link href="/ar" lang="ar" className="hidden min-[360px]:flex items-center h-10 px-2 text-sm font-medium text-white/80">ع</Link>
               <a
                 href="https://discord.gg/CXceJWnwNT"
                 target="_blank"

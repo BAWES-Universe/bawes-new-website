@@ -379,3 +379,11 @@
   .uh-build .uh-sheet i { width: 70%; }
   .uh-cam, .uh-prox .uh-ring, .uh-prox .uh-hint, .uh-av.uh-mover, .uh-rug, .uh-swatches i { transition: none !important; }
 }
+
+/* Brick says hello on the first screen */
+.uh-greet { display: flex; align-items: flex-end; gap: 14px; margin-bottom: 26px; --s: 3; }
+.uh-greet .uh-bk { position: relative; transform: none; flex: none; }
+.uh-greet-say { text-wrap: balance; background: #fff; color: #1b1830; font-size: 17px; line-height: 1.45; padding: 12px 16px; border-radius: 18px 18px 18px 4px; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+[dir='rtl'] .uh-greet-say { border-radius: 18px 18px 4px 18px; }
+@media (max-width: 640px) { .uh-greet { margin: 20px 0 18px; --s: 2.5; } .uh-greet-say { font-size: 15.5px; margin-bottom: 24px; } }
+@media (max-width: 640px) { .uh-cta > * { padding-inline: 20px; } }

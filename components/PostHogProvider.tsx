@@ -31,7 +31,7 @@ export default function PostHogProvider({ children }: { children: React.ReactNod
 
       // Session recording — full user sessions
       session_recording: {
-        maskAllInputs: false,
+        maskAllInputs: true,
         maskInputOptions: {
           password: true,
         },

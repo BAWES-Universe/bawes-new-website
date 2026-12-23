@@ -98,7 +98,7 @@ export default function FeaturesOverviewPage() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-gutter">
           <FeatureCard href="/features/brick" icon="smart_toy" title="Brick" desc="Your own AI companion. Everyone gets one, and it is yours from day one." />
-          <FeatureCard href="/features/apps" icon="apps" title="Apps" desc="Connect email, calendar, GitHub and 1,700+ more. You choose what runs right away and what asks first." />
+          <FeatureCard href="/features/apps" icon="apps" title="Apps" desc="Connect email, calendar, GitHub and 2,100+ more. You choose what runs right away and what asks first." />
           <FeatureCard href="/features/artifacts" icon="auto_awesome" title="Artifacts" desc="Ask for a page, a mini app, a document or a drawing, and keep what it makes." />
           <FeatureCard href="/features/artifact-community" icon="public" title="Community" desc="Make an artifact public, feature your best, and find what other people made." />
           <FeatureCard href="/features/brick-templates" icon="content_copy" title="Brick Templates" desc="Start a new Brick from one someone shared, or share yours." />

@@ -9,7 +9,7 @@ import PageClosing from '@/components/page/PageClosing'
 
 const features = [
   { title: 'Brick', icon: 'smart_toy', description: 'Your own AI companion. Everyone gets one, and it is yours from day one.' },
-  { title: 'Apps', icon: 'apps', description: 'Connect email, calendar, GitHub and 1,700+ more. You choose what runs right away and what asks first.' },
+  { title: 'Apps', icon: 'apps', description: 'Connect email, calendar, GitHub and 2,100+ more. You choose what runs right away and what asks first.' },
   { title: 'Artifacts', icon: 'auto_awesome', description: 'Ask for a page, a mini app, a document or a drawing, and keep what it makes.' },
   { title: 'Community', icon: 'public', description: 'Make an artifact public, feature your best, and find what other people made.' },
   { title: 'Brick Templates', icon: 'content_copy', description: 'Start a new Brick from one someone shared, or share yours.' },

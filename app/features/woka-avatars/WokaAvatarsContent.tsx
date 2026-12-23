@@ -8,9 +8,9 @@ export default function WokaAvatarsPageContent() {
       <PageHero
         crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'Build & Create', href: '/build' }]}
         here="Avatars"
-        title={<>Pixel art. <span className="text-gradient-accent">Infinite personalities.</span></>}
+        title={<>Your avatar. <span className="text-gradient-accent">Infinite personalities.</span></>}
         lead={<>Pick a colourful avatar or build your own, change it whenever you like, and take it with you into every world.</>}
-        detail={[<>Pipoya-style user avatars: colourful, expressive pixel art characters. Customize your look and express yourself in every world.</>]}
+        detail={[<>Six parts to mix, or one button for a surprise. Your look goes with you into every world.</>]}
         scene="looks"
         actions={[{ label: 'See all features', href: '/features-overview' }]}
         source="page_features_woka_avatars"

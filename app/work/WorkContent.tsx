@@ -212,7 +212,7 @@ export default function WorkContent() {
                 color: 'teal-500',
                 isLive: false,
               },
-            ].map((component, index) => {
+            ].filter((c) => c.website).map((component, index) => {
               const colors = getColorClasses(component.color)
               return (
               <motion.div
@@ -286,14 +286,7 @@ export default function WorkContent() {
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                         </svg>
                       </motion.a>
-                    ) : (
-                      <div className="w-full flex items-center justify-between px-4 py-3 border border-white/10 bg-white/5 text-white/50 rounded-lg opacity-60 cursor-not-allowed">
-                        <span>Coming Soon</span>
-                        <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                      </div>
-                    )}
+                    ) : null}
                     {component.discord && (
                       <motion.a
                         href={component.discord}

@@ -253,7 +253,7 @@ export const GUIDE: GuidePage[] = [
   {
     slug: 'apps',
     name: 'Apps',
-    description: 'Connect email, calendar, GitHub and 1,700+ more Apps, choose which of your Bricks can use each one, and decide what they do right away and what they ask first.',
+    description: 'Connect email, calendar, GitHub and 2,100+ more Apps, choose which of your Bricks can use each one, and decide what they do right away and what they ask first.',
     title: ['Connect', 'your Apps'],
     lead: 'Connect an App once. Then choose which of your Bricks can use it, and what each one may do with it.',
     scene: 'desks',

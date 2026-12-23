@@ -29,8 +29,8 @@ const botCaps = [
 
 const useCases = [
   { emoji: '🏠', title: 'Personal', desc: 'Your own space, your own AI companions, friends welcome anytime.', href: '/use-cases/personal' },
-  { emoji: '🏢', title: 'Work', desc: 'Team rooms, focus pods, standup bots and a watercooler that works.', href: '/use-cases/work' },
-  { emoji: '🎮', title: 'Community', desc: 'Event halls, gaming rooms, a bot that greets every newcomer by name.', href: '/use-cases/community' },
+  { emoji: '🏢', title: 'Work', desc: 'Team rooms, focus pods, a standup resident and a watercooler that works.', href: '/use-cases/work' },
+  { emoji: '🎮', title: 'Community', desc: 'Event halls, gaming rooms, a resident that greets every newcomer by name.', href: '/use-cases/community' },
   { emoji: '🎓', title: 'Learning', desc: 'Lecture halls, study groups and teaching assistants that never sleep.', href: '/use-cases/learning' },
   { emoji: '🌐', title: 'Events', desc: 'Sponsor rooms, networking zones and a main stage.', href: '/use-cases/events' },
   { emoji: '💰', title: 'Commerce', desc: 'A shop people walk into, with your own payment tools behind it.', href: '/use-cases/commerce' },
@@ -55,7 +55,7 @@ const artifacts: { kind: string; colour?: string; thumb: 'app' | 'page' | 'doc' 
 
 const appTiles = ['#93c5fd', '#fbbf24', '#f472b6', '#34d399', '#a78bfa', '#67e8f9']
 
-/* Names shown in the moving rows. Apps: well-known ones from the 1,700+ list. AI and voice: providers Universe supports today. */
+/* Names shown in the moving rows. Apps: well-known ones from the 2,100+ list. AI and voice: providers Universe supports today. */
 const appNames = ['Gmail', 'Google Calendar', 'Notion', 'GitHub', 'Slack', 'Google Drive', 'Linear', 'Google Sheets', 'Figma', 'Trello', 'Airtable', 'HubSpot', 'Discord', 'Outlook', 'Asana', 'Jira', 'Dropbox', 'Shopify', 'YouTube', 'Calendly']
 const aiNames = ['Universe AI', 'OpenAI', 'Claude', 'Gemini', 'DeepSeek', 'xAI', 'Mistral', 'Groq', 'OpenRouter', 'Qwen', 'Kimi', 'Together AI', 'Fireworks AI', 'Cerebras', 'Hugging Face', 'LM Studio', 'Ollama', 'Any OpenAI-compatible server']
 const voiceNames = ['ElevenLabs', 'Cartesia', 'Deepgram', 'Soniox', 'Fish Audio', 'Hume', 'Azure AI Speech', 'Google', 'OpenAI', 'AssemblyAI', 'Speechmatics', 'Rime', 'Inworld', 'MiniMax', 'Resemble AI', 'Gladia']
@@ -155,14 +155,18 @@ export default function Home() {
               </h1>
             </motion.div>
             <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.15 }}>
+              <div className="uh-greet">
+                <Brick colour="orange" />
+                <p className="uh-greet-say"><b>Hi, I&apos;m Brick!</b> Come in. I&apos;ll keep you company.</p>
+              </div>
               <p className="uh-lead">
                 Walk in, meet people and make a space of your own. <b>Build anything</b> with Brick, the AI
                 that lives here with you, and connect it to the Apps you already use.
               </p>
               <div className="uh-cta">
                 <EnterCta source="hero" />
-                <a href="#brick" onClick={() => captureCtaClick('Meet Brick', 'hero')} className="cta-secondary">
-                  Meet Brick
+                <a href="#feel" onClick={() => captureCtaClick('Look around', 'hero')} className="cta-secondary">
+                  Look around
                 </a>
               </div>
               <ul className="uh-facts">
@@ -321,7 +325,7 @@ export default function Home() {
           <div className="uh-lane surface-card">
             <div>
               <b>
-                <span className="uh-big text-gradient-accent">1,700+</span>Apps
+                <span className="uh-big text-gradient-accent">2,100+</span>Apps
               </b>
               <p>Connect one in a tap. Not listed? Paste its MCP link and add your own.</p>
             </div>
