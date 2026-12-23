@@ -1,5 +1,6 @@
 'use client'
 
+import { useState } from 'react'
 import Link from 'next/link'
 import { motion, MotionConfig } from 'framer-motion'
 import Plaza from '@/components/home/Plaza'
@@ -23,7 +24,7 @@ const botCaps = [
   { icon: 'stream', title: 'Streams', desc: 'Token-by-token replies, tool calls mid-stream.', href: '/features/bot-streaming' },
   { icon: 'perm_media', title: 'Sends media', desc: 'Images, audio, video and files, delivered in-world.', href: '/features/bot-media-sending' },
   { icon: 'directions_walk', title: 'Behaviours', desc: 'Idle, patrol or social. Real pathfinding on the real map.', href: '/features/bot-behaviors' },
-  { icon: 'tune', title: 'Any model', desc: 'OpenAI, local models via LM Studio, vision models per bot.', href: '/features/bot-provider-config' },
+  { icon: 'tune', title: 'Any model', desc: 'OpenAI, local models via LM Studio, vision models per Brick.', href: '/features/bot-provider-config' },
   { icon: 'account_tree', title: 'Makes more Bricks', desc: 'Ask your Brick for a helper and it makes one on the spot.', href: '/features/recursive-bots' },
 ]
 
@@ -135,6 +136,8 @@ function Ticker({ names, seconds, reverse = false }: { names: string[]; seconds:
    ═══════════════════════════════════════════════════════════════ */
 
 export default function Home() {
+  /* Brick hops each time the visitor presses Enter. A new key starts the animation again. */
+  const [hops, setHops] = useState(0)
   return (
     <MotionConfig reducedMotion="user">
     <div className="uh relative z-10 overflow-x-clip">
@@ -156,7 +159,9 @@ export default function Home() {
             </motion.div>
             <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.15 }}>
               <div className="uh-greet">
-                <Brick colour="orange" />
+                <span key={hops} className={hops ? 'uh-greet-hop' : 'uh-greet-still'}>
+                  <Brick colour="orange" />
+                </span>
                 <p className="uh-greet-say"><b>Hi, I&apos;m Brick!</b> Come in. I&apos;ll keep you company.</p>
               </div>
               <p className="uh-lead">
@@ -164,7 +169,7 @@ export default function Home() {
                 that lives here with you, and connect it to the Apps you already use.
               </p>
               <div className="uh-cta">
-                <EnterCta source="hero" />
+                <EnterCta source="hero" onEnter={() => setHops((n) => n + 1)} />
                 <a href="#feel" onClick={() => captureCtaClick('Look around', 'hero')} className="cta-secondary">
                   Look around
                 </a>

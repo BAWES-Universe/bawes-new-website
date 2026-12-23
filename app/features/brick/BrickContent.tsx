@@ -6,7 +6,7 @@ export default function BrickPageContent() {
   return (
     <div className="pt-20 relative min-h-screen overflow-hidden">
       <PageHero
-        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'AI Bots', href: '/ai-bots' }]}
+        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'Bricks', href: '/ai-bots' }]}
         here="Brick"
         title={<>Meet Brick. <span className="text-gradient-accent">Yours from day one.</span></>}
         lead={<>Brick is your own AI companion, and everyone gets one. Ask it anything, hand it a job, or give it a goal and it keeps at it while you are away.</>}
@@ -33,7 +33,7 @@ export default function BrickPageContent() {
           { icon: "forum", title: "Chat or call", text: "Message it, send it a file or a voice note, or press Call and talk out loud.", more: { label: "Talking out loud", href: "/guide/talking-out-loud" } },
           { icon: "extension", title: "Uses your Apps", text: "Connect email, calendar, GitHub and more. You choose what it does right away and what it asks first.", more: { label: "Apps", href: "/features/apps" } },
           { icon: "auto_awesome", title: "Makes things", text: "Pages, mini apps, documents and drawings, made in the chat and kept in Your artifacts.", more: { label: "Artifacts", href: "/features/artifacts" } },
-          { icon: "psychology", title: "Remembers you", text: "It keeps what matters from your chats. Only you see the list, and you can make it forget one thing or everything.", more: { label: "Bot memory", href: "/features/bot-memory" } },
+          { icon: "psychology", title: "Remembers you", text: "It keeps what matters from your chats. Only you see the list, and you can make it forget one thing or everything.", more: { label: "Brick memory", href: "/features/bot-memory" } },
           { icon: "flag", title: "Keeps going", text: "A reminder, a morning briefing, a price to watch or a goal. It works while you are away and tells you when something changes.", more: { label: "Goals and tasks", href: "/features/goals-and-tasks" } },
           { icon: "computer", title: "Has a computer", text: "For the jobs no App can do, it gets its own computer. Watch it work, and take over when you want.", more: { label: "A computer for your Brick", href: "/features/brick-computer" } },
           { icon: "add_circle", title: "Makes more Bricks", text: "Ask for a helper for one job and it makes one on the spot.", more: { label: "More Bricks", href: "/features/recursive-bots" } },

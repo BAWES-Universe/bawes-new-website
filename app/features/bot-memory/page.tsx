@@ -3,17 +3,17 @@ import type { Metadata } from 'next'
 import BotMemoryPageContent from './BotMemoryContent'
 
 export const metadata: Metadata = {
-  title: 'Bot Memory',
-  description: 'Persistent conversation memory lets bots remember past interactions, user preferences, and important context across sessions.',
+  title: 'Brick Memory',
+  description: 'Persistent conversation memory lets Bricks remember past interactions, user preferences, and important context across sessions.',
   openGraph: {
-    title: 'Bot Memory',
-    description: 'Persistent conversation memory lets bots remember past interactions, user preferences, and important context across sessions.',
+    title: 'Brick Memory',
+    description: 'Persistent conversation memory lets Bricks remember past interactions, user preferences, and important context across sessions.',
     type: 'website',
     images: [SOCIAL_IMAGE],
   },
   twitter: {
-    title: 'Bot Memory',
-    description: 'Persistent conversation memory lets bots remember past interactions, user preferences, and important context across sessions.',
+    title: 'Brick Memory',
+    description: 'Persistent conversation memory lets Bricks remember past interactions, user preferences, and important context across sessions.',
     card: 'summary_large_image',
     images: [SOCIAL_IMAGE],
   },

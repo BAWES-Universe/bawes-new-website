@@ -26,7 +26,7 @@ export default function OrbitOperatorPageContent() {
           { icon: "group_add", title: "Members and invitations", text: "Invite people to a world, change what they may do, or remove them." },
           { icon: "military_tech", title: "Roles", text: "Make roles with a name, a colour and a badge, and choose what each role may do." },
           { icon: "monitoring", title: "Visitors", text: "See who visited a universe, a world or a room." },
-          { icon: "key", title: "AI keys", text: "Add your own AI and voice keys and lend them to a universe for its bots.", more: { label: "Bot provider config", href: "/features/bot-provider-config" } },
+          { icon: "key", title: "AI keys", text: "Add your own AI and voice keys and lend them to a universe for its Bricks.", more: { label: "Brick provider config", href: "/features/bot-provider-config" } },
           { icon: "travel_explore", title: "Discover", text: "Browse public universes, worlds, rooms and people, and star the rooms you like." },
           { icon: "id_card", title: "Your visit card", text: "What other people see when they look you up." },
         ]}
@@ -37,8 +37,8 @@ export default function OrbitOperatorPageContent() {
         title="A few more tools for the host"
         cards={[
           { icon: "face", title: "Avatar sets", text: "Add your own avatars and companions, and choose who may wear them.", more: { label: "Avatar platform", href: "/features/avatar-platform" } },
-          { icon: "auto_awesome", title: "Universe AI", text: "Set which AI providers answer when a bot runs on Universe AI, and see the usage." },
-          { icon: "dns", title: "MCP servers", text: "Manage the tool servers bots can connect to.", more: { label: "Bot tool calling", href: "/features/bot-tools" } },
+          { icon: "auto_awesome", title: "Universe AI", text: "Set which AI providers answer when a Brick runs on Universe AI, and see the usage." },
+          { icon: "dns", title: "MCP servers", text: "Manage the tool servers Bricks can connect to.", more: { label: "Brick tool calling", href: "/features/bot-tools" } },
           { icon: "category", title: "Template library", text: "Manage the categories, templates and maps people can start a room from." },
         ]}
       />

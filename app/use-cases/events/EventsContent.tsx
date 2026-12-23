@@ -45,7 +45,7 @@ export default function UseCaseEventsPageContent() {
           { icon: "mic", title: "Megaphone", text: "Stage and audience areas, with raise hand and invite to speak.", more: { label: "Megaphone", href: "/features/megaphone" } },
           { icon: "forum", title: "Proximity chat", text: "Natural conversation in the lounges.", more: { label: "Proximity chat", href: "/features/proximity-chat" } },
           { icon: "map", title: "Maps", text: "Stage layouts, audience areas and venue design.", more: { label: "Maps", href: "/features/maps" } },
-          { icon: "smart_toy", title: "Bot guides", text: "Bots that welcome guests and walk them to the right room.", more: { label: "Bot behaviors", href: "/features/bot-behaviors" } },
+          { icon: "smart_toy", title: "Brick guides", text: "Residents that welcome guests and walk them to the right room.", more: { label: "Brick behaviors", href: "/features/bot-behaviors" } },
           { icon: "directions_walk", title: "Follow", text: "Lead a group through the venue on a tour.", more: { label: "Follow", href: "/features/follow" } },
         ]}
       />

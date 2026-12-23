@@ -131,7 +131,7 @@ export default function Footer() {
                 <ul className="space-y-3">
                   {[
                     { label: 'Communication', href: '/communication' },
-                    { label: 'AI Bots', href: '/ai-bots' },
+                    { label: 'Bricks', href: '/ai-bots' },
                     { label: 'Build & Create', href: '/build' },
                     { label: 'Platform', href: '/platform' },
                     { label: 'All Features', href: '/features-overview' },

@@ -6,7 +6,7 @@ export default function BrickComputerPageContent() {
   return (
     <div className="pt-20 relative min-h-screen overflow-hidden">
       <PageHero
-        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'AI Bots', href: '/ai-bots' }]}
+        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'Bricks', href: '/ai-bots' }]}
         here="A Computer for Your Brick"
         title={<>Give your Brick <span className="text-gradient-accent">its own computer.</span></>}
         lead={<>With its own computer, your Brick does the jobs no App can do. It uses real websites and real files, the way you would, and keeps going while you are away.</>}
@@ -71,7 +71,7 @@ export default function BrickComputerPageContent() {
           { label: "Brick", href: "/features/brick", note: "Your own AI companion." },
           { label: "Goals and tasks", href: "/features/goals-and-tasks", note: "Jobs that carry on while you are away." },
           { label: "Apps", href: "/features/apps", note: "For everything that does have an App." },
-          { label: "Bot file parsing", href: "/features/bot-file-parsing", note: "Hand it a file to read." },
+          { label: "Brick file parsing", href: "/features/bot-file-parsing", note: "Hand it a file to read." },
         ]}
       />
 

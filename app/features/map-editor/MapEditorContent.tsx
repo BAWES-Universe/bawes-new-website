@@ -21,7 +21,7 @@ export default function MapEditorPageContent() {
         title="Pick a tool, click the map"
         steps={[
           { title: "Open the map editor", text: "It opens on top of the room you are standing in." },
-          { title: "Pick a tool", text: "Objects, Areas, Bots or Delete." },
+          { title: "Pick a tool", text: "Objects, Areas, Bricks or Delete." },
           { title: "Click the map", text: "What you place is there for everyone right away." },
         ]}
       />
@@ -46,7 +46,7 @@ export default function MapEditorPageContent() {
           <>Who may edit is set with tags.</>,
         ]}
         facts={[
-          ["Tools", "Objects, Areas, Bots, Delete"],
+          ["Tools", "Objects, Areas, Bricks, Delete"],
           ["Base map", "Tiled"],
           ["Editing rights", "By tag"],
           ["Shortcuts", "R to turn, Ctrl+Z to undo"],

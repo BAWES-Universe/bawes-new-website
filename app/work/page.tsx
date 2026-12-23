@@ -4,16 +4,16 @@ import WorkContent from './WorkContent'
 
 export const metadata: Metadata = {
   title: 'Work With Universe',
-  description: 'Discover and connect powerful components to enhance your Universe experience — bots, maps, communication, and platform tools.',
+  description: 'Discover and connect powerful components to enhance your Universe experience — Bricks, maps, communication, and platform tools.',
   openGraph: {
     title: 'Work With Universe',
-    description: 'Discover and connect powerful components to enhance your Universe experience — bots, maps, communication, and platform tools.',
+    description: 'Discover and connect powerful components to enhance your Universe experience — Bricks, maps, communication, and platform tools.',
     type: 'website',
     images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Work With Universe',
-    description: 'Discover and connect powerful components to enhance your Universe experience — bots, maps, communication, and platform tools.',
+    description: 'Discover and connect powerful components to enhance your Universe experience — Bricks, maps, communication, and platform tools.',
     card: 'summary_large_image',
     images: [SOCIAL_IMAGE],
   },

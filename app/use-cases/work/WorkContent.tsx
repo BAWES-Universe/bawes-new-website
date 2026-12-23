@@ -35,7 +35,7 @@ export default function UseCaseWorkPageContent() {
           { icon: "desk", title: "Your own desk", text: "Claim a personal desk, so people know where to find you." },
           { icon: "present_to_all", title: "Screen sharing", text: "Show your screen to the people standing with you.", more: { label: "Screen sharing", href: "/features/screen-sharing" } },
           { icon: "circle", title: "Status", text: "Online, Away, Back in a moment, Busy or Do not disturb. People see it before they walk over.", more: { label: "Availability status", href: "/features/availability-status" } },
-          { icon: "smart_toy", title: "AI at the front desk", text: "A bot can welcome visitors, answer questions and show them the way.", more: { label: "Bot behaviors", href: "/features/bot-behaviors" } },
+          { icon: "smart_toy", title: "AI at the front desk", text: "A Brick can welcome visitors, answer questions and show them the way.", more: { label: "Brick behaviors", href: "/features/bot-behaviors" } },
           { icon: "chat", title: "Chat that stays", text: "Direct messages and chat rooms keep their history between visits.", more: { label: "Matrix chat", href: "/features/matrix-chat" } },
         ]}
       />

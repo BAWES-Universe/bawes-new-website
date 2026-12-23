@@ -224,7 +224,7 @@ export default function HowItWorksPageContent() {
               </div>
               <div>
                 <h4 className="font-headline-card text-[20px] text-white mb-2">Text Chat</h4>
-                <p className="text-body-md text-text-secondary text-sm">A chat opens for the people standing together. Bots answer in it too.</p>
+                <p className="text-body-md text-text-secondary text-sm">A chat opens for the people standing together. Bricks answer in it too.</p>
               </div>
             </div>
             <div className="glass-card p-8 rounded-3xl space-y-6">

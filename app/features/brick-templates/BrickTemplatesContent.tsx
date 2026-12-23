@@ -6,7 +6,7 @@ export default function BrickTemplatesPageContent() {
   return (
     <div className="pt-20 relative min-h-screen overflow-hidden">
       <PageHero
-        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'AI Bots', href: '/ai-bots' }]}
+        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'Bricks', href: '/ai-bots' }]}
         here="Brick Templates"
         title={<>Borrow a great Brick. <span className="text-gradient-accent">Make it yours.</span></>}
         lead={<>Start a new Brick from a template someone shared. You get your own Brick, with its own name, memory and chats, and you can change anything after.</>}

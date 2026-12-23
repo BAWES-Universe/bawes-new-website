@@ -4,16 +4,16 @@ import LegalPageContent from './LegalContent'
 
 export const metadata: Metadata = {
   title: 'Legal',
-  description: 'Privacy policy, terms of service, and fair usage for BAWES Universe. Clear, honest legal terms for the decentralized future.',
+  description: 'Privacy policy, terms of service, and fair usage for BAWES Universe, in plain words.',
   openGraph: {
     title: 'Legal',
-    description: 'Privacy policy, terms of service, and fair usage for BAWES Universe. Clear, honest legal terms for the decentralized future.',
+    description: 'Privacy policy, terms of service, and fair usage for BAWES Universe, in plain words.',
     type: 'website',
     images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Legal',
-    description: 'Privacy policy, terms of service, and fair usage for BAWES Universe. Clear, honest legal terms for the decentralized future.',
+    description: 'Privacy policy, terms of service, and fair usage for BAWES Universe, in plain words.',
     card: 'summary_large_image',
     images: [SOCIAL_IMAGE],
   },

@@ -34,7 +34,7 @@ export default function SelfHostingPageContent() {
           { icon: "hub", title: "Orbit", text: "Accounts, universes, worlds, rooms, members and roles. It answers the game through the Admin API.", more: { label: "Admin API", href: "/features/admin-api" } },
           { icon: "videocam", title: "Voice and video", text: "Small conversations go browser to browser. LiveKit carries the bigger ones, and a TURN server helps people behind strict networks." },
           { icon: "chat", title: "Chat", text: "A Matrix server, Synapse, keeps direct messages and chat rooms.", more: { label: "Matrix chat", href: "/features/matrix-chat" } },
-          { icon: "smart_toy", title: "AI bots", text: "The bot server runs your bots, on Universe AI providers you set or on keys people bring." },
+          { icon: "smart_toy", title: "Bricks", text: "The Brick server runs your Bricks, on Universe AI providers you set or on keys people bring." },
           { icon: "badge", title: "Sign-in", text: "Any login service that speaks OpenID Connect.", more: { label: "OIDC Auth", href: "/features/oidc-auth" } },
         ]}
       />
@@ -49,7 +49,7 @@ cd workadventure-universe
 cp .env.template .env
 docker compose up
 
-# with the AI bots too
+# with Bricks too
 docker compose -f docker-compose.yaml -f docker-compose.bots.yaml up
 
 # then open http://play.workadventure.localhost`}

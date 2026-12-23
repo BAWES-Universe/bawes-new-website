@@ -5,5 +5,5 @@ export const SOCIAL_IMAGE = {
   url: '/images/universe-social.png',
   width: 1200,
   height: 630,
-  alt: 'Enter the Universe — a Woka and Brick approach a glowing doorway.',
+  alt: 'Enter the Universe — an avatar and Brick approach a glowing doorway.',
 }

@@ -31,7 +31,7 @@ export default function UseCaseCommunityPageContent() {
         cards={[
           { icon: "map", title: "Your own rooms", text: "Design the space with the map editor: areas, objects, sounds and places to gather.", more: { label: "Map editor", href: "/features/map-editor" } },
           { icon: "military_tech", title: "Roles and badges", text: "Give people roles with a name, a colour and a badge, and choose what each role may do." },
-          { icon: "smart_toy", title: "AI bots", text: "Greeters, guides and helpers that live in your space and talk with members.", more: { label: "AI bots", href: "/ai-bots" } },
+          { icon: "smart_toy", title: "Bricks", text: "Greeters, guides and helpers that live in your space and talk with members.", more: { label: "Bricks", href: "/ai-bots" } },
           { icon: "campaign", title: "Reach everyone", text: "Broadcast a message, a voice note or go live, to one place or the whole universe.", more: { label: "Broadcasting", href: "/features/broadcasting" } },
           { icon: "mic", title: "A stage", text: "Put a stage and an audience area in a room. People on the stage are heard by the whole audience.", more: { label: "Megaphone", href: "/features/megaphone" } },
           { icon: "chat", title: "Chat that stays", text: "Chat rooms and direct messages run on Matrix and keep their history.", more: { label: "Matrix chat", href: "/features/matrix-chat" } },

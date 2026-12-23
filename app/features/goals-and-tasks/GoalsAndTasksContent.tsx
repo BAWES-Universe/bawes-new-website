@@ -6,7 +6,7 @@ export default function GoalsAndTasksPageContent() {
   return (
     <div className="pt-20 relative min-h-screen overflow-hidden">
       <PageHero
-        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'AI Bots', href: '/ai-bots' }]}
+        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'Bricks', href: '/ai-bots' }]}
         here="Goals and Tasks"
         title={<>Give it a goal. <span className="text-gradient-accent">It keeps at it.</span></>}
         lead={<>Give your Brick something to keep working on. It plans the steps, keeps at it while you are away, and messages you only when something changes or it needs you.</>}

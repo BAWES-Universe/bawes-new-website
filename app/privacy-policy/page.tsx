@@ -34,7 +34,7 @@ export default function PrivacyPolicy() {
       <Section className="pt-32">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold mb-8 text-white">Privacy Policy</h1>
-          <p className="text-white/50 mb-8">Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
+          <p className="text-white/50 mb-8">Last updated: December 23, 2026</p>
           
           <div className="prose prose-invert max-w-none space-y-6 text-white/70">
                   <section>
@@ -79,7 +79,7 @@ export default function PrivacyPolicy() {
             <section>
               <h2 className="text-2xl font-semibold text-white mb-4">6. Your Rights</h2>
               <p>
-                You have the right to access, update, or delete your personal information at any time. If you wish to exercise these rights, please contact us through our contact page.
+                To ask about your information, write to <a href="mailto:contact@bawes.net" className="text-white underline underline-offset-4">contact@bawes.net</a>.
               </p>
             </section>
 

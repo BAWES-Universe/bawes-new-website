@@ -6,7 +6,7 @@ export default function ArtifactCommunityPageContent() {
   return (
     <div className="pt-20 relative min-h-screen overflow-hidden">
       <PageHero
-        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'AI Bots', href: '/ai-bots' }, { label: 'Artifacts', href: '/features/artifacts' }]}
+        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'Bricks', href: '/ai-bots' }, { label: 'Artifacts', href: '/features/artifacts' }]}
         here="Community"
         title={<>Show your work. <span className="text-gradient-accent">Find everyone else’s.</span></>}
         lead={<>Make an artifact public and it goes on your page, where anyone can find it. Browse what other people made in Community.</>}
@@ -20,7 +20,7 @@ export default function ArtifactCommunityPageContent() {
         eyebrow="How it works"
         title="From your chat to your page"
         steps={[
-          { title: "Make it public", text: "In Share, choose Public. Only you can do this for your artifact. A bot never can." },
+          { title: "Make it public", text: "In Share, choose Public. Only you can do this for your artifact. A Brick never can." },
           { title: "Feature your best", text: "Pin your favourites to the top of your page." },
           { title: "Browse Community", text: "Open Artifacts and look through Community: Featured, New and Popular, or by kind." },
         ]}
@@ -43,7 +43,7 @@ export default function ArtifactCommunityPageContent() {
         title="Good to know"
         body={[
           <>A link is unlisted: only people you hand it to find it. Public is listed on your page and can appear in Community.</>,
-          <>While an artifact is public, only its owner can ask a bot for changes, so nobody else can change what is on your page.</>,
+          <>While an artifact is public, only its owner can ask a Brick for changes, so nobody else can change what is on your page.</>,
           <>Only opens by signed-in people count toward Popular, and your own never do.</>,
         ]}
         facts={[

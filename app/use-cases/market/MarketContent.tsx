@@ -22,7 +22,7 @@ export default function UseCaseMarketPageContent() {
         cards={[
           { icon: "storefront", title: "Shops and services", text: "Brand rooms, community stores, service desks and pop-ups. Customers look around together with friends.", more: { label: "Powered by Proximity Chat", href: "/features/proximity-chat" } },
           { icon: "festival", title: "Markets and malls", text: "Shared market areas for launches, showcases and discovery. People explore together, not alone in a browser tab." },
-          { icon: "smart_toy", title: "Staff that never sleeps", text: "AI bots welcome visitors, answer questions and walk them to the right stand.", more: { label: "Bot behaviors", href: "/features/bot-behaviors" } },
+          { icon: "smart_toy", title: "Staff that never sleeps", text: "Resident Bricks welcome visitors, answer questions and walk them to the right stand.", more: { label: "Brick behaviors", href: "/features/bot-behaviors" } },
         ]}
       />
 
@@ -31,7 +31,7 @@ export default function UseCaseMarketPageContent() {
         title="Three examples"
         cards={[
           { icon: "checkroom", title: "Brand showroom", text: "A clothing brand builds a store. Visitors walk through, and walking up to a display opens that product in the brand web shop." },
-          { icon: "support_agent", title: "Service desk", text: "A university sets up a service desk room. Students walk in and talk to staff or an AI bot about enrolment and schedules." },
+          { icon: "support_agent", title: "Service desk", text: "A university sets up a service desk room. Students walk in and talk to staff or a Brick about enrolment and schedules." },
           { icon: "storefront", title: "Pop-up market", text: "During an event, vendors each get a stand. Guests browse together and talk to the vendors by walking up." },
         ]}
       />

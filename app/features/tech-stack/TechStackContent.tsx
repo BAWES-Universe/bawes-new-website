@@ -26,7 +26,7 @@ export default function TechStackPageContent() {
           { icon: "videocam", title: "Voice and video", text: "WebRTC, browser to browser for small conversations. LiveKit for bigger ones. A TURN server for strict networks.", more: { label: "Proximity chat", href: "/features/proximity-chat" } },
           { icon: "chat", title: "Chat", text: "Matrix, with a Synapse server, for direct messages and chat rooms.", more: { label: "Matrix chat", href: "/features/matrix-chat" } },
           { icon: "hub", title: "Orbit", text: "Next.js and React, with Prisma on PostgreSQL.", more: { label: "Orbit", href: "/features/orbit-operator" } },
-          { icon: "smart_toy", title: "AI", text: "A bot server in TypeScript. It talks to many AI and voice providers and gives bots tools over MCP.", more: { label: "Bot tool calling", href: "/features/bot-tools" } },
+          { icon: "smart_toy", title: "AI", text: "A Brick server in TypeScript. It talks to many AI and voice providers and gives Bricks tools over MCP.", more: { label: "Brick tool calling", href: "/features/bot-tools" } },
           { icon: "map", title: "Maps", text: "Maps in the Tiled format, edited in the built-in map editor and kept by a map storage service.", more: { label: "Map editor", href: "/features/map-editor" } },
           { icon: "code", title: "Scripting", text: "A JavaScript and TypeScript API for maps that react to people.", more: { label: "Scripting API", href: "/features/scripting" } },
         ]}
@@ -45,7 +45,7 @@ export default function TechStackPageContent() {
           ["Video", "WebRTC and LiveKit"],
           ["Chat", "Matrix"],
           ["Orbit", "Next.js, Prisma, PostgreSQL"],
-          ["Bot tools", "MCP"],
+          ["Brick tools", "MCP"],
         ]}
         links={[{ label: "Self-hosting", href: "/features/self-hosting" }, { label: "WorkAdventure fork", href: "/workadventure-fork" }, { label: "Developer hub", href: "/developers" }]}
       />

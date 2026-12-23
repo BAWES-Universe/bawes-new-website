@@ -34,18 +34,18 @@ export default function WokaAvatarsPageContent() {
           { icon: "casino", title: "Randomize", text: "Out of ideas? One button gives you a new look." },
           { icon: "pets", title: "A companion", text: "Bring a little companion that follows you around." },
           { icon: "badge", title: "Your name", text: "Your name floats above your avatar so people know who you are." },
-          { icon: "smart_toy", title: "Bots wear them too", text: "AI bots use the same avatars, so they look like they belong.", more: { label: "Bot avatars", href: "/features/bot-avatars" } },
+          { icon: "smart_toy", title: "Bricks wear them too", text: "Bricks use the same avatars, so they look like they belong.", more: { label: "Brick avatars", href: "/features/bot-avatars" } },
         ]}
       />
 
       <PartBuilders
-        title="Layers of pixel art"
+        title="Layer by layer"
         body={[
           <>An avatar is a stack of small picture layers, one for each part. The server keeps the list of what people may pick, so nobody can load a picture of their own choosing.</>,
           <>When you host Universe yourself, you add your own sets in Orbit.</>,
         ]}
         facts={[
-          ["Style", "Pipoya pixel art"],
+          ["Style", "Colourful and expressive"],
           ["Parts", "Six"],
           ["Companions", "Yes"],
           ["Your own sets", "In Orbit"],

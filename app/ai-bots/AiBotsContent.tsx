@@ -15,20 +15,20 @@ const features = [
   { title: 'Brick Templates', icon: 'content_copy', description: 'Start a new Brick from one someone shared, or share yours.' },
   { title: 'Goals and Tasks', icon: 'flag', description: 'Give your Brick a goal, a schedule or a reminder. It keeps at it while you are away.' },
   { title: 'A Computer for Your Brick', icon: 'computer', description: 'For the jobs no App can do. Watch it work, and take over when you want.' },
-  { title: 'Bot Behaviors', icon: 'psychology', description: 'Bots that stay put, wander, walk a route, come over and show the way.' },
-  { title: 'Bot Memory', icon: 'memory', description: 'Persistent memory so bots remember past conversations and context.' },
-  { title: 'Bot Streaming Chat', icon: 'message', description: 'Real-time streaming responses for natural conversational flow.' },
-  { title: 'Bot Tool Calling', icon: 'handyman', description: 'Let bots invoke tools and APIs to perform actions on your behalf.' },
-  { title: 'Bot Avatars', icon: 'face', description: 'Customize bot appearances with unique avatars and visual identities.' },
-  { title: 'Bot Emotions', icon: 'favorite', description: 'Feelings a bot builds toward each person, from how their chats go.' },
-  { title: 'Bot Greetings', icon: 'waving_hand', description: 'A hello in the bot’s own words when someone comes close.' },
-  { title: 'Bot Provider Config', icon: 'settings', description: 'Configure AI providers — OpenAI, Anthropic, local models, and more.' },
-  { title: 'Recursive Bots', icon: 'device_hub', description: 'Ask your Brick for a helper and it makes one. Or run a team of bots in one room, each with its own model, memory and tools.' },
-  { title: 'Bot Editor', icon: 'edit', description: 'Visual editor to create, tweak, and manage your bot fleet.' },
-  { title: 'Bot File Parsing', icon: 'description', description: 'Bots analyze PDF, Word, Excel, and web pages.' },
-  { title: 'Bot Media Sending', icon: 'image', description: 'Auto-send tool-generated images and video to users.' },
-  { title: 'Bot Gallery', icon: 'photo_library', description: 'Multi-image gallery messages with lightbox navigation.' },
-  { title: 'Bot Pending Media', icon: 'schedule', description: 'Queue media for delivery when users return.' },
+  { title: 'Brick Behaviors', icon: 'psychology', description: 'Bricks that stay put, wander, walk a route, come over and show the way.' },
+  { title: 'Brick Memory', icon: 'memory', description: 'Persistent memory so Bricks remember past conversations and context.' },
+  { title: 'Brick Streaming Chat', icon: 'message', description: 'Real-time streaming responses for natural conversational flow.' },
+  { title: 'Brick Tool Calling', icon: 'handyman', description: 'Let Bricks invoke tools and APIs to perform actions on your behalf.' },
+  { title: 'Brick Avatars', icon: 'face', description: 'Customize Brick appearances with unique avatars and visual identities.' },
+  { title: 'Brick Emotions', icon: 'favorite', description: 'Feelings a Brick builds toward each person, from how their chats go.' },
+  { title: 'Brick Greetings', icon: 'waving_hand', description: 'A hello in the Brick’s own words when someone comes close.' },
+  { title: 'Brick Provider Config', icon: 'settings', description: 'Configure AI providers — OpenAI, Anthropic, local models, and more.' },
+  { title: 'Recursive Bricks', icon: 'device_hub', description: 'Ask your Brick for a helper and it makes one. Or run a team of Bricks in one room, each with its own model, memory and tools.' },
+  { title: 'Brick Editor', icon: 'edit', description: 'Visual editor to create, tweak, and manage your fleet of Bricks.' },
+  { title: 'Brick File Parsing', icon: 'description', description: 'Bricks analyze PDF, Word, Excel, and web pages.' },
+  { title: 'Brick Media Sending', icon: 'image', description: 'Auto-send tool-generated images and video to users.' },
+  { title: 'Brick Gallery', icon: 'photo_library', description: 'Multi-image gallery messages with lightbox navigation.' },
+  { title: 'Brick Pending Media', icon: 'schedule', description: 'Queue media for delivery when users return.' },
 ]
 
 const featureSlugs: Record<string, string> = {
@@ -39,20 +39,20 @@ const featureSlugs: Record<string, string> = {
   'Brick Templates': '/features/brick-templates',
   'Goals and Tasks': '/features/goals-and-tasks',
   'A Computer for Your Brick': '/features/brick-computer',
-  'Bot Avatars': '/features/bot-avatars',
-  'Bot Greetings': '/features/bot-greetings',
-  'Bot Editor': '/features/bot-editor',
-  'Bot Emotions': '/features/bot-emotions',
-  'Bot Memory': '/features/bot-memory',
-  'Bot Behaviors': '/features/bot-behaviors',
-  'Bot Tool Calling': '/features/bot-tools',
-  'Bot Provider Config': '/features/bot-provider-config',
-  'Bot Streaming Chat': '/features/bot-streaming',
-  'Recursive Bots': '/features/recursive-bots',
-  'Bot File Parsing': '/features/bot-file-parsing',
-  'Bot Media Sending': '/features/bot-media-sending',
-  'Bot Gallery': '/features/bot-gallery',
-  'Bot Pending Media': '/features/bot-pending-media',
+  'Brick Avatars': '/features/bot-avatars',
+  'Brick Greetings': '/features/bot-greetings',
+  'Brick Editor': '/features/bot-editor',
+  'Brick Emotions': '/features/bot-emotions',
+  'Brick Memory': '/features/bot-memory',
+  'Brick Behaviors': '/features/bot-behaviors',
+  'Brick Tool Calling': '/features/bot-tools',
+  'Brick Provider Config': '/features/bot-provider-config',
+  'Brick Streaming Chat': '/features/bot-streaming',
+  'Recursive Bricks': '/features/recursive-bots',
+  'Brick File Parsing': '/features/bot-file-parsing',
+  'Brick Media Sending': '/features/bot-media-sending',
+  'Brick Gallery': '/features/bot-gallery',
+  'Brick Pending Media': '/features/bot-pending-media',
 }
 
 export default function AiBotsContent() {
@@ -60,11 +60,11 @@ export default function AiBotsContent() {
     <div className="pt-20">
       <PageHero
         crumbs={[{ label: 'Features', href: '/features-overview' }]}
-        here="AI Bots"
-        title={<>AI bots that <span className="text-gradient-accent">live in your world</span></>}
-        lead={<>Bots are AI helpers with a body and a place in your space. They greet people, answer questions, remember, and get things done.</>}
+        here="Bricks"
+        title={<>Bricks that <span className="text-gradient-accent">live in your world</span></>}
+        lead={<>Bricks are AI helpers with a body and a place in your space. They greet people, answer questions, remember, and get things done.</>}
         detail={[
-          <>Intelligent agents that inhabit your universe. Create, configure, and deploy bots that interact, remember, and act.</>,
+          <>Intelligent residents that inhabit your universe. Create, configure, and deploy Bricks that interact, remember, and act.</>,
         ]}
         scene="resident"
         actions={[{ label: 'See all features', href: '/features-overview' }]}
@@ -102,7 +102,7 @@ export default function AiBotsContent() {
 
       <PageClosing
         title={<>Bring your world to life</>}
-        links={[{ label: 'Start building bots', href: '/contact' }, { label: 'See all features', href: '/features-overview' }]}
+        links={[{ label: 'Start building Bricks', href: '/contact' }, { label: 'See all features', href: '/features-overview' }]}
         source="page_ai_bots"
       />
     </div>

@@ -46,7 +46,7 @@ export default function WorkAdventureForkPageContent() {
                 <span className="material-symbols-outlined text-secondary">auto_awesome</span>
               </div>
               <h3 className="font-headline-card text-headline-card text-on-surface mb-4">Extended Feature Set</h3>
-              <p className="text-text-secondary">Adds AI-powered bots, advanced scripting, enhanced communication tools, and a richer map ecosystem beyond what WorkAdventure provides out of the box.</p>
+              <p className="text-text-secondary">Adds Bricks, advanced scripting, enhanced communication tools, and a richer map ecosystem beyond what WorkAdventure provides out of the box.</p>
             </div>
             <div className="glass-card p-card-padding rounded-2xl">
               <div className="w-12 h-12 rounded-xl bg-tertiary/10 flex items-center justify-center mb-6">

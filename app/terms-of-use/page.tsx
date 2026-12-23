@@ -34,7 +34,7 @@ export default function TermsOfUse() {
       <Section className="pt-32">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold mb-8 text-white">Terms of Use</h1>
-          <p className="text-white/50 mb-8">Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
+          <p className="text-white/50 mb-8">Last updated: December 23, 2026</p>
           
           <div className="prose prose-invert max-w-none space-y-6 text-white/70">
                   <section>

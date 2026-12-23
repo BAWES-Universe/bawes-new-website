@@ -119,7 +119,7 @@ export default function MarketPageContent() {
             </div>
             <div className="p-8 space-y-4">
               <h3 className="font-headline-card text-headline-card text-white">Brand Showroom</h3>
-              <p className="text-on-surface-variant text-sm leading-relaxed">A clothing brand sets up a virtual store. Visitors walk through, see products on display, and click to purchase through Shopify. Staff bots guide visitors to new arrivals.</p>
+              <p className="text-on-surface-variant text-sm leading-relaxed">A clothing brand sets up a virtual store. Visitors walk through, see products on display, and click to purchase through Shopify. Staff residents guide visitors to new arrivals.</p>
             </div>
           </div>
           <div className="glass-card flex flex-col rounded-2xl overflow-hidden group">
@@ -129,7 +129,7 @@ export default function MarketPageContent() {
             </div>
             <div className="p-8 space-y-4">
               <h3 className="font-headline-card text-headline-card text-white">Service Desk</h3>
-              <p className="text-on-surface-variant text-sm leading-relaxed">A university sets up a service desk room. Students walk in, speak to staff or an AI bot, and get help with enrollment, payments, and scheduling.</p>
+              <p className="text-on-surface-variant text-sm leading-relaxed">A university sets up a service desk room. Students walk in, speak to staff or a Brick, and get help with enrollment, payments, and scheduling.</p>
             </div>
           </div>
           <div className="glass-card flex flex-col rounded-2xl overflow-hidden group">

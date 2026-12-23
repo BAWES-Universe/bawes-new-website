@@ -35,7 +35,7 @@ export default function AvatarPlatformPageContent() {
           { icon: "upload", title: "Your own art", text: "Upload the pictures for each layer and each companion." },
           { icon: "public", title: "Where a set shows up", text: "Offer a set everywhere, in one universe or in one world." },
           { icon: "verified_user", title: "Who may wear it", text: "Open a set to everyone, to people with a certain tag, or to people you name." },
-          { icon: "smart_toy", title: "Sets for bots", text: "Choose which sets bots may wear.", more: { label: "Bot avatars", href: "/features/bot-avatars" } },
+          { icon: "smart_toy", title: "Sets for Bricks", text: "Choose which sets Bricks may wear.", more: { label: "Brick avatars", href: "/features/bot-avatars" } },
         ]}
       />
 

@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     template: '%s | BAWES Universe',
   },
   description: 'Walk into a shared world where people, AI agents, and communities work, learn, and connect — in real time, in actual space.',
-  keywords: ['BAWES', 'Universe', 'spatial', 'AI bots', 'virtual worlds', 'metaverse', 'collaboration'],
+  keywords: ['BAWES', 'Universe', 'spatial', 'Bricks', 'virtual worlds', 'metaverse', 'collaboration'],
   authors: [{ name: 'BAWES' }],
   openGraph: {
     title: 'BAWES Universe — People and AI Living Together',

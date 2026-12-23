@@ -3,7 +3,7 @@
 import { captureEnterUniverse, getCrossDomainUrl, UNIVERSE_URL } from '@/lib/posthog'
 
 /** The main "Enter the Universe" button, in the brand's pill style. */
-export default function EnterCta({ source, className = '' }: { source: string; className?: string }) {
+export default function EnterCta({ source, className = '', onEnter }: { source: string; className?: string; onEnter?: () => void }) {
   return (
     <a
       href={UNIVERSE_URL}
@@ -13,6 +13,7 @@ export default function EnterCta({ source, className = '' }: { source: string; c
         e.preventDefault()
         captureEnterUniverse(source)
         window.open(getCrossDomainUrl(UNIVERSE_URL), '_blank', 'noopener')
+        onEnter?.()
       }}
       className={`cta-primary ${className}`}
     >

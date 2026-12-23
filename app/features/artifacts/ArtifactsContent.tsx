@@ -6,7 +6,7 @@ export default function ArtifactsPageContent() {
   return (
     <div className="pt-20 relative min-h-screen overflow-hidden">
       <PageHero
-        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'AI Bots', href: '/ai-bots' }]}
+        crumbs={[{ label: 'Features', href: '/features-overview' }, { label: 'Bricks', href: '/ai-bots' }]}
         here="Artifacts"
         title={<>Ask for anything. <span className="text-gradient-accent">Keep what it makes.</span></>}
         lead={<>Ask your Brick or any resident for a page, a mini app, a document or a drawing. It is made right in the chat, and it is yours.</>}
@@ -44,7 +44,7 @@ export default function ArtifactsPageContent() {
           { icon: "history", title: "Versions", text: "Ask for a change and you get a new version. Look at an older one, and restore it if you like it better." },
           { icon: "group", title: "Who can open it", text: "People in this chat, just you, anyone with the link, or public." },
           { icon: "publish", title: "Publish", text: "Publish a finished version and keep working on the next one in private. People see the published one until you publish again." },
-          { icon: "collections", title: "Your artifacts", text: "Everything you made, from every bot and every chat, in one list." },
+          { icon: "collections", title: "Your artifacts", text: "Everything you made, from every Brick and every chat, in one list." },
           { icon: "payments", title: "Pages that take a payment", text: "Add your payment service key in Apps and ask for a page that takes a payment. Buyers pay on the service’s own page." },
           { icon: "public", title: "Community", text: "Make an artifact public and it goes on your page, where anyone can find it.", more: { label: "Community", href: "/features/artifact-community" } },
         ]}
@@ -71,7 +71,7 @@ export default function ArtifactsPageContent() {
           { label: "Community", href: "/features/artifact-community", note: "Show your work and find everyone else’s." },
           { label: "Brick", href: "/features/brick", note: "Your own AI companion makes them for you." },
           { label: "Apps", href: "/features/apps", note: "Where a payment key lives." },
-          { label: "Bot gallery", href: "/features/bot-gallery", note: "Pictures and video a bot sends you." },
+          { label: "Brick gallery", href: "/features/bot-gallery", note: "Pictures and video a Brick sends you." },
         ]}
       />
 

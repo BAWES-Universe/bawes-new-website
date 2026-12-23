@@ -9,16 +9,16 @@ import PageClosing from '@/components/page/PageClosing'
 
 export const metadata: Metadata = {
   title: 'Features Overview — Everything Universe Can Do',
-  description: 'Explore every feature in the BAWES Universe platform — AI bots, spatial world, MCP integration, communication, and more.',
+  description: 'Explore every feature in the BAWES Universe platform — Bricks, spatial world, MCP integration, communication, and more.',
   openGraph: {
     title: 'Features Overview — Everything Universe Can Do',
-    description: 'Explore every feature in the BAWES Universe platform — AI bots, spatial world, MCP integration, communication, and more.',
+    description: 'Explore every feature in the BAWES Universe platform — Bricks, spatial world, MCP integration, communication, and more.',
     type: 'website',
     images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Features Overview — Everything Universe Can Do',
-    description: 'Explore every feature in the BAWES Universe platform — AI bots, spatial world, MCP integration, communication, and more.',
+    description: 'Explore every feature in the BAWES Universe platform — Bricks, spatial world, MCP integration, communication, and more.',
     card: 'summary_large_image',
     images: [SOCIAL_IMAGE],
   },
@@ -92,9 +92,9 @@ export default function FeaturesOverviewPage() {
       <section className="relative">
         <div className="mb-12">
           <h2 className="font-headline-section text-headline-section mb-4">
-            <Link href="/ai-bots" className="hover:text-primary transition-colors">AI Bots</Link>
+            <Link href="/ai-bots" className="hover:text-primary transition-colors">Bricks</Link>
           </h2>
-          <p className="text-text-secondary max-w-2xl">Intelligent agents that inhabit your universe. Create, configure, and deploy bots that interact, remember, and act.</p>
+          <p className="text-text-secondary max-w-2xl">Intelligent residents that inhabit your universe. Create, configure, and deploy Bricks that interact, remember, and act.</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-gutter">
           <FeatureCard href="/features/brick" icon="smart_toy" title="Brick" desc="Your own AI companion. Everyone gets one, and it is yours from day one." />
@@ -104,20 +104,20 @@ export default function FeaturesOverviewPage() {
           <FeatureCard href="/features/brick-templates" icon="content_copy" title="Brick Templates" desc="Start a new Brick from one someone shared, or share yours." />
           <FeatureCard href="/features/goals-and-tasks" icon="flag" title="Goals and Tasks" desc="Give your Brick a goal, a schedule or a reminder. It keeps at it while you are away." />
           <FeatureCard href="/features/brick-computer" icon="computer" title="A Computer for Your Brick" desc="For the jobs no App can do. Watch it work, and take over when you want." />
-          <FeatureCard href="/features/bot-behaviors" icon="psychology" title="Bot Behaviors" desc="Bots that stay put, wander, walk a route, come over and show the way." />
-          <FeatureCard href="/features/bot-memory" icon="memory" title="Bot Memory" desc="Bots remember past interactions, creating persistent relationships with users." />
-          <FeatureCard href="/features/bot-streaming" icon="stream" title="Streaming Chat" desc="Replies that appear in the chat as the bot writes them." />
-          <FeatureCard href="/features/bot-tools" icon="construction" title="Bot Tool Calling" desc="Bots can interact with APIs and external tools to perform real-world tasks." />
-          <FeatureCard href="/features/bot-avatars" icon="face" title="Bot Avatars" desc="Customize bot appearances with unique avatars and visual identities." />
-          <FeatureCard href="/features/bot-emotions" icon="favorite" title="Bot Emotions" desc="Feelings a bot builds toward each person, from how their chats go." />
-          <FeatureCard href="/features/bot-greetings" icon="waving_hand" title="Bot Greetings" desc="A hello in the bot’s own words when someone comes close." />
-          <FeatureCard href="/features/bot-provider-config" icon="settings" title="Bot Provider Config" desc="Configure AI providers — OpenAI, Anthropic, local models, and more." />
-          <FeatureCard href="/features/recursive-bots" icon="device_hub" title="Recursive Bots" desc="Ask your Brick for a helper and it makes one. Or run a team of bots in one room, each with its own model, memory and tools." />
-          <FeatureCard href="/features/bot-editor" icon="edit" title="Bot Editor" desc="Visual editor to create, tweak, and manage your entire bot fleet." />
-          <FeatureCard href="/features/bot-file-parsing" icon="description" title="Bot File Parsing" desc="Bots analyze PDF, Word, Excel, and web pages — extract content and answer questions." />
-          <FeatureCard href="/features/bot-media-sending" icon="image" title="Bot Media Sending" desc="Pictures, video and files a bot makes with its tools arrive in your chat." />
-          <FeatureCard href="/features/bot-gallery" icon="photo_library" title="Bot Gallery" desc="Multi-image gallery messages with responsive grid and full-screen lightbox." />
-          <FeatureCard href="/features/bot-pending-media" icon="schedule" title="Bot Pending Media" desc="Queue media for delivery when users return — nothing gets lost." />
+          <FeatureCard href="/features/bot-behaviors" icon="psychology" title="Brick Behaviors" desc="Bricks that stay put, wander, walk a route, come over and show the way." />
+          <FeatureCard href="/features/bot-memory" icon="memory" title="Brick Memory" desc="Bricks remember past interactions, creating persistent relationships with users." />
+          <FeatureCard href="/features/bot-streaming" icon="stream" title="Streaming Chat" desc="Replies that appear in the chat as the Brick writes them." />
+          <FeatureCard href="/features/bot-tools" icon="construction" title="Brick Tool Calling" desc="Bricks can interact with APIs and external tools to perform real-world tasks." />
+          <FeatureCard href="/features/bot-avatars" icon="face" title="Brick Avatars" desc="Customize Brick appearances with unique avatars and visual identities." />
+          <FeatureCard href="/features/bot-emotions" icon="favorite" title="Brick Emotions" desc="Feelings a Brick builds toward each person, from how their chats go." />
+          <FeatureCard href="/features/bot-greetings" icon="waving_hand" title="Brick Greetings" desc="A hello in the Brick’s own words when someone comes close." />
+          <FeatureCard href="/features/bot-provider-config" icon="settings" title="Brick Provider Config" desc="Configure AI providers — OpenAI, Anthropic, local models, and more." />
+          <FeatureCard href="/features/recursive-bots" icon="device_hub" title="Recursive Bricks" desc="Ask your Brick for a helper and it makes one. Or run a team of Bricks in one room, each with its own model, memory and tools." />
+          <FeatureCard href="/features/bot-editor" icon="edit" title="Brick Editor" desc="Visual editor to create, tweak, and manage your entire fleet of Bricks." />
+          <FeatureCard href="/features/bot-file-parsing" icon="description" title="Brick File Parsing" desc="Bricks analyze PDF, Word, Excel, and web pages — extract content and answer questions." />
+          <FeatureCard href="/features/bot-media-sending" icon="image" title="Brick Media Sending" desc="Pictures, video and files a Brick makes with its tools arrive in your chat." />
+          <FeatureCard href="/features/bot-gallery" icon="photo_library" title="Brick Gallery" desc="Multi-image gallery messages with responsive grid and full-screen lightbox." />
+          <FeatureCard href="/features/bot-pending-media" icon="schedule" title="Brick Pending Media" desc="Queue media for delivery when users return — nothing gets lost." />
         </div>
       </section>
 
@@ -171,10 +171,10 @@ export default function FeaturesOverviewPage() {
           <p className="text-text-secondary max-w-2xl">Connect to any data source or extend the platform with Model Context Protocol and open-source foundations.</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
-          <FeatureCard href="/mcp-integration" icon="hub" title="Server Management" desc="Add, test and remove Model Context Protocol servers for each bot." />
+          <FeatureCard href="/mcp-integration" icon="hub" title="Server Management" desc="Add, test and remove Model Context Protocol servers for each Brick." />
           <FeatureCard href="/mcp-integration" icon="key" title="Auth Protocols" desc="Support for OAuth, Bearer, and API Key authentication for secure MCP connections." />
-          <FeatureCard href="/mcp-integration" icon="visibility" title="Tool calls in chat" desc="Show the names of the tools a bot uses in the chat, or keep them hidden." />
-          <FeatureCard href="/mcp-integration" icon="lock" title="Approvals" desc="A bot asks first before it changes, deletes or sends anything with a tool." />
+          <FeatureCard href="/mcp-integration" icon="visibility" title="Tool calls in chat" desc="Show the names of the tools a Brick uses in the chat, or keep them hidden." />
+          <FeatureCard href="/mcp-integration" icon="lock" title="Approvals" desc="A Brick asks first before it changes, deletes or sends anything with a tool." />
           <FeatureCard href="/workadventure-fork" icon="terminal" title="WorkAdventure Fork" desc="Universe is built on WorkAdventure, the open source project for walk-around spaces." />
         </div>
       </section>

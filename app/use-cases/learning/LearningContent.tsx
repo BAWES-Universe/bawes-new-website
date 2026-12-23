@@ -33,7 +33,7 @@ export default function UseCaseLearningPageContent() {
           { icon: "present_to_all", title: "Slides and demos", text: "Share a screen with the room, or open a website or a file when people walk into an area.", more: { label: "Screen sharing", href: "/features/screen-sharing" } },
           { icon: "groups", title: "Study rooms", text: "Rooms where everyone inside talks together, and quiet zones for reading.", more: { label: "Meeting rooms", href: "/features/meeting-rooms" } },
           { icon: "desk", title: "Mentor offices", text: "A personal desk or a lockable room for one to one guidance.", more: { label: "Lock", href: "/features/lock-discuss" } },
-          { icon: "smart_toy", title: "AI tutors", text: "Bots that answer questions any time and read the PDFs, slides and spreadsheets students hand them.", more: { label: "Bot file parsing", href: "/features/bot-file-parsing" } },
+          { icon: "smart_toy", title: "AI tutors", text: "Bricks that answer questions any time and read the PDFs, slides and spreadsheets students hand them.", more: { label: "Brick file parsing", href: "/features/bot-file-parsing" } },
           { icon: "campaign", title: "Announcements", text: "Broadcast to the whole campus for orientations and guest lectures.", more: { label: "Broadcasting", href: "/features/broadcasting" } },
         ]}
       />
@@ -52,7 +52,7 @@ export default function UseCaseLearningPageContent() {
         links={[
           { label: "Meeting rooms", href: "/features/meeting-rooms", note: "A room for a proper sit-down." },
           { label: "Follow", href: "/features/follow", note: "Keep a group together on a tour." },
-          { label: "AI bots", href: "/ai-bots", note: "Everything bots can do." },
+          { label: "Bricks", href: "/ai-bots", note: "Everything Bricks can do." },
           { label: "How it works", href: "/how-it-works", note: "Universe in a few steps." },
         ]}
       />

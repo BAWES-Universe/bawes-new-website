@@ -16,9 +16,9 @@ export default function McpIntegrationPageContent() {
         here="MCP Integration"
         eyebrow="Model Context Protocol"
         title={<>Connect <span className="text-gradient-accent">everything</span></>}
-        lead={<>Let your bots use the tools you already rely on, such as calendars, databases and ticket systems, without leaving your universe.</>}
+        lead={<>Let your Bricks use the tools you already rely on, such as calendars, databases and ticket systems, without leaving your universe.</>}
         detail={[
-          <>Model Context Protocol (MCP) integration lets your bots connect to any tool, API, or data source. Give your AI agents real-time access to calendars, databases, ticketing systems, and more — all from inside your universe.</>,
+          <>Model Context Protocol (MCP) integration lets your Bricks connect to any tool, API, or data source. Give your Bricks real-time access to calendars, databases, ticketing systems, and more — all from inside your universe.</>,
         ]}
         scene="desks"
         actions={[{ label: 'View MCP servers', href: 'https://github.com/BAWES-Universe/workadventure-universe/blob/universe/docs/developer/bots/mcp-servers.md' }, { label: 'Map scripting docs', href: 'https://github.com/BAWES-Universe/workadventure-universe/tree/universe/docs/developer/map-scripting' }]}
@@ -30,7 +30,7 @@ export default function McpIntegrationPageContent() {
         <div className="max-w-container-max mx-auto px-gutter">
           <div className="text-center mb-16">
             <h2 className="font-headline-section text-headline-section text-on-surface">How MCP Works</h2>
-            <p className="text-text-secondary max-w-xl mx-auto mt-4">Bots discover and call tools via the Model Context Protocol over HTTP.</p>
+            <p className="text-text-secondary max-w-xl mx-auto mt-4">Bricks discover and call tools via the Model Context Protocol over HTTP.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
             <div className="glass-card p-6 rounded-xl text-center">
@@ -38,7 +38,7 @@ export default function McpIntegrationPageContent() {
                 <span className="material-symbols-outlined text-primary">search</span>
               </div>
               <h3 className="font-bold text-white mb-2">1. Discover Tools</h3>
-              <p className="text-text-secondary text-sm">On startup and every hour, the bot calls <code className="text-primary text-xs">tools/list</code> on each MCP server to discover available capabilities.</p>
+              <p className="text-text-secondary text-sm">On startup and every hour, the Brick calls <code className="text-primary text-xs">tools/list</code> on each MCP server to discover available capabilities.</p>
             </div>
             <div className="glass-card p-6 rounded-xl text-center">
               <div className="w-14 h-14 rounded-full bg-secondary/10 flex items-center justify-center mx-auto mb-4 border border-secondary/20">
@@ -52,7 +52,7 @@ export default function McpIntegrationPageContent() {
                 <span className="material-symbols-outlined text-tertiary">call_made</span>
               </div>
               <h3 className="font-bold text-white mb-2">3. Execute & Respond</h3>
-              <p className="text-text-secondary text-sm">The bot sends <code className="text-tertiary text-xs">tools/call</code> to the MCP server and feeds the result back to the AI for the final response.</p>
+              <p className="text-text-secondary text-sm">The Brick sends <code className="text-tertiary text-xs">tools/call</code> to the MCP server and feeds the result back to the AI for the final response.</p>
             </div>
           </div>
         </div>
@@ -63,7 +63,7 @@ export default function McpIntegrationPageContent() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h2 className="font-headline-section text-headline-section text-on-surface">Registering an MCP Server</h2>
-            <p className="text-text-secondary">In the in-game bot editor, under <strong>MCP Servers</strong>, you can add, edit, test, and remove servers. Each server requires:</p>
+            <p className="text-text-secondary">In the in-game Brick editor, under <strong>MCP Servers</strong>, you can add, edit, test, and remove servers. Each server requires:</p>
             <div className="glass-card p-6 rounded-xl">
               <div className="space-y-4">
                 <div className="flex items-start gap-3">
@@ -169,7 +169,7 @@ Content-Type: application/json
                 <span className="material-symbols-outlined text-secondary">call</span>
                 tools/call
               </h3>
-              <p className="text-text-secondary text-sm mb-4">When the AI selects a tool, the bot sends a <code className="text-purple-400 text-xs">tools/call</code> request with the chosen arguments.</p>
+              <p className="text-text-secondary text-sm mb-4">When the AI selects a tool, the Brick sends a <code className="text-purple-400 text-xs">tools/call</code> request with the chosen arguments.</p>
               <div className="glass-card rounded-xl overflow-hidden border border-purple-500/20">
                 <div className="flex items-center gap-2 px-3 py-2 border-b border-white/5 bg-white/5">
                   <div className="flex gap-1.5">
@@ -195,7 +195,7 @@ Content-Type: application/json
           </div>
           <div className="mt-8 text-center">
             <p className="text-text-secondary text-sm max-w-xl mx-auto">
-              Timeout: <strong className="text-white">set for each bot</strong>, under Patience. Requests exceeding it are dropped and the AI is told the tool did not answer.
+              Timeout: <strong className="text-white">set for each Brick</strong>, under Patience. Requests exceeding it are dropped and the AI is told the tool did not answer.
               All tool requests are sent with <code className="text-primary text-xs">player_id</code> for per-user session tracking.
             </p>
           </div>
@@ -235,7 +235,7 @@ Content-Type: application/json
                   <span className="material-symbols-outlined text-primary text-sm flex-shrink-0 mt-0.5">cached</span>
                   <div>
                     <p className="text-sm font-semibold text-white">Tool List Caching</p>
-                    <p className="text-xs text-text-secondary">The tool list from <code className="text-purple-400">tools/list</code> is cached for 1 hour across all players. Tool changes may take up to 1 hour to propagate unless the bot is restarted.</p>
+                    <p className="text-xs text-text-secondary">The tool list from <code className="text-purple-400">tools/list</code> is cached for 1 hour across all players. Tool changes may take up to 1 hour to propagate unless the Brick is restarted.</p>
                   </div>
                 </div>
               </div>
@@ -343,12 +343,12 @@ app.listen(3001);`}</code></pre>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <Link href="/features/bot-tools" className="glass-card p-card-padding rounded-2xl group cursor-pointer">
             <span className="material-symbols-outlined text-primary mb-4 text-3xl">handyman</span>
-            <h3 className="font-headline-card text-headline-card text-on-surface mb-2 group-hover:text-primary transition-colors">Bot Tool Calling</h3>
-            <p className="text-text-secondary text-sm">Bots invoke tools inside conversations to perform real-world actions.</p>
+            <h3 className="font-headline-card text-headline-card text-on-surface mb-2 group-hover:text-primary transition-colors">Brick Tool Calling</h3>
+            <p className="text-text-secondary text-sm">Bricks invoke tools inside conversations to perform real-world actions.</p>
           </Link>
           <Link href="/features/bot-behaviors" className="glass-card p-card-padding rounded-2xl group cursor-pointer">
             <span className="material-symbols-outlined text-secondary mb-4 text-3xl">psychology</span>
-            <h3 className="font-headline-card text-headline-card text-on-surface mb-2 group-hover:text-secondary transition-colors">Bot Behaviors</h3>
+            <h3 className="font-headline-card text-headline-card text-on-surface mb-2 group-hover:text-secondary transition-colors">Brick Behaviors</h3>
             <p className="text-text-secondary text-sm">Define complex behavioral patterns and personality-driven AI responses.</p>
           </Link>
           <Link href="/features/scripting" className="glass-card p-card-padding rounded-2xl group cursor-pointer">
@@ -360,8 +360,8 @@ app.listen(3001);`}</code></pre>
       </section>
 
       <PageClosing
-        title={<>Ready to connect your bots?</>}
-        body={<>Give your AI agents the power to act. MCP integration unlocks a new dimension of bot capabilities.</>}
+        title={<>Ready to connect your Bricks?</>}
+        body={<>Give your Bricks the power to act. MCP integration unlocks a new dimension of what a Brick can do.</>}
         links={[{ label: 'Get started with MCP', href: 'https://github.com/BAWES-Universe/workadventure-universe/blob/universe/docs/developer/bots/mcp-servers.md' }, { label: 'Explore map scripting', href: 'https://github.com/BAWES-Universe/workadventure-universe/tree/universe/docs/developer/map-scripting' }]}
         source="page_mcp_integration"
       />

@@ -4,16 +4,16 @@ import UseCaseWorkPageContent from './WorkContent'
 
 export const metadata: Metadata = {
   title: 'Universe for Work',
-  description: 'Replace endless Slack threads and Zoom links with a spatial office. Walk into a room, see who is there, and start working with proximity chat, meeting rooms and AI bots.',
+  description: 'Replace endless Slack threads and Zoom links with a spatial office. Walk into a room, see who is there, and start working with proximity chat, meeting rooms and Bricks.',
   openGraph: {
     title: 'Universe for Work',
-    description: 'Replace endless Slack threads and Zoom links with a spatial office. Walk into a room, see who is there, and start working with proximity chat, meeting rooms and AI bots.',
+    description: 'Replace endless Slack threads and Zoom links with a spatial office. Walk into a room, see who is there, and start working with proximity chat, meeting rooms and Bricks.',
     type: 'website',
     images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Universe for Work',
-    description: 'Replace endless Slack threads and Zoom links with a spatial office. Walk into a room, see who is there, and start working with proximity chat, meeting rooms and AI bots.',
+    description: 'Replace endless Slack threads and Zoom links with a spatial office. Walk into a room, see who is there, and start working with proximity chat, meeting rooms and Bricks.',
     card: 'summary_large_image',
     images: [SOCIAL_IMAGE],
   },

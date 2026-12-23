@@ -21,7 +21,7 @@ export default function UseCaseCommercePageContent() {
         title="Bring what you sell to where people are"
         cards={[
           { icon: "storefront", title: "A shop you walk into", text: "Open your online store, your booking page or your payment link when someone walks up to a stand." },
-          { icon: "support_agent", title: "Someone at the counter", text: "Your team talks to customers face to face. An AI bot covers the hours when nobody is there.", more: { label: "Bot tool calling", href: "/features/bot-tools" } },
+          { icon: "support_agent", title: "Someone at the counter", text: "Your team talks to customers face to face. A Brick covers the hours when nobody is there.", more: { label: "Brick tool calling", href: "/features/bot-tools" } },
           { icon: "workspace_premium", title: "Members-only rooms", text: "Limit an area to people with a certain role, such as members or VIP guests." },
           { icon: "podium", title: "Events for customers", text: "Launches, demos and talks on a stage, broadcast across your universe.", more: { label: "See Broadcasting", href: "/features/broadcasting" } },
         ]}
@@ -43,21 +43,21 @@ export default function UseCaseCommercePageContent() {
           <>Universe does not replace your commerce tools and does not take payments for you. It gives them a place people can walk into.</>,
           <>Sell with the shop, ticket or subscription tool you already use. Then give the buyer a role in Orbit, and that role opens the right rooms.</>,
           <>Your Brick can also make a page that takes a payment through your own payment service. The buyer pays on that service’s own page.</>,
-          <>Bots can use tools over MCP, so a bot can look things up in the systems you connect. It asks first before it changes or sends anything.</>,
+          <>Bricks can use tools over MCP, so a Brick can look things up in the systems you connect. It asks first before it changes or sends anything.</>,
         ]}
         facts={[
           ["Payments", "In your own tools"],
           ["Your shop in a room", "Open a website"],
           ["Access", "By role"],
-          ["Bots", "Tools over MCP"],
+          ["Bricks", "Tools over MCP"],
         ]}
-        links={[{ label: "Pages that take a payment", href: "/features/artifacts" }, { label: "Bot tool calling", href: "/features/bot-tools" }, { label: "Bot memory", href: "/features/bot-memory" }, { label: "Self-hosting", href: "/features/self-hosting" }]}
+        links={[{ label: "Pages that take a payment", href: "/features/artifacts" }, { label: "Brick tool calling", href: "/features/bot-tools" }, { label: "Brick memory", href: "/features/bot-memory" }, { label: "Self-hosting", href: "/features/self-hosting" }]}
       />
 
       <PartRelated
         links={[
-          { label: "Bot tool calling", href: "/features/bot-tools", note: "Bots that get things done." },
-          { label: "Bot memory", href: "/features/bot-memory", note: "A concierge that remembers customers." },
+          { label: "Brick tool calling", href: "/features/bot-tools", note: "Bricks that get things done." },
+          { label: "Brick memory", href: "/features/bot-memory", note: "A concierge that remembers customers." },
           { label: "Self-hosting", href: "/features/self-hosting", note: "Keep everything on your own servers." },
           { label: "Market", href: "/use-cases/market", note: "Shops and markets in shared spaces." },
         ]}

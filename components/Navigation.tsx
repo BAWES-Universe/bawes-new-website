@@ -42,7 +42,7 @@ const dropdowns: NavDropdown[] = [
     icon: 'grid_view',
     items: [
       { label: 'Communication', href: '/communication', description: 'Proximity chat, text, voice, events' },
-      { label: 'AI Bots', href: '/ai-bots', description: 'Autonomous agents with memory & tools' },
+      { label: 'Bricks', href: '/ai-bots', description: 'Autonomous agents with memory & tools' },
       { label: 'Build & Create', href: '/build', description: 'Maps, scripting, entities, zones' },
       { label: 'Platform', href: '/platform', description: 'Self-hosting, auth, API, white label' },
     ],
@@ -52,8 +52,8 @@ const dropdowns: NavDropdown[] = [
     icon: 'cases',
     items: [
       { label: 'For Personal', href: '/use-cases/personal', description: 'AI companions, your own space' },
-      { label: 'For Work', href: '/use-cases/work', description: 'Team spaces, focus rooms, standup bots' },
-      { label: 'For Community', href: '/use-cases/community', description: 'Events, gaming, welcome bots' },
+      { label: 'For Work', href: '/use-cases/work', description: 'Team spaces, focus rooms, standup residents' },
+      { label: 'For Community', href: '/use-cases/community', description: 'Events, gaming, welcome residents' },
       { label: 'For Learning', href: '/use-cases/learning', description: 'Study rooms, AI teaching assistants' },
       { label: 'For Events', href: '/use-cases/events', description: 'Conferences, broadcasts, meetups' },
       { label: 'For Commerce', href: '/use-cases/commerce', description: 'Shops, services, members' },

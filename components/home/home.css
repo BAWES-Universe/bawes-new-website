@@ -384,6 +384,10 @@
 .uh-greet { display: flex; align-items: flex-end; gap: 14px; margin-bottom: 26px; --s: 3; }
 .uh-greet .uh-bk { position: relative; transform: none; flex: none; }
 .uh-greet-say { text-wrap: balance; background: #fff; color: #1b1830; font-size: 17px; line-height: 1.45; padding: 12px 16px; border-radius: 18px 18px 18px 4px; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+.uh-greet-hop, .uh-greet-still { display: flex; flex: none; }
+.uh-greet-hop { animation: uh-greet-hop 0.55s ease-out; }
+@keyframes uh-greet-hop { 35% { transform: translateY(-22px); } 65% { transform: translateY(0); } 80% { transform: translateY(-7px); } }
+@media (prefers-reduced-motion: reduce) { .uh-greet-hop { animation: none; } }
 [dir='rtl'] .uh-greet-say { border-radius: 18px 18px 4px 18px; }
 @media (max-width: 640px) { .uh-greet { margin: 20px 0 18px; --s: 2.5; } .uh-greet-say { font-size: 15.5px; margin-bottom: 24px; } }
 @media (max-width: 640px) { .uh-cta > * { padding-inline: 20px; } }
