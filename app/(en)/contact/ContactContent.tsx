@@ -10,7 +10,8 @@ function openAsEmail(e: React.FormEvent<HTMLFormElement>) {
   e.preventDefault()
   const f = new FormData(e.currentTarget)
   const body = [f.get('message'), f.get('details'), `${f.get('name')}, ${f.get('email')}`].filter(Boolean).join('\n\n')
-  window.location.href = `mailto:contact@bawes.net?subject=${encodeURIComponent('Hello from bawes.net')}&body=${encodeURIComponent(body)}`
+  const subject = 'Hello from bawes.net'
+  window.location.href = `mailto:contact@bawes.net?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 }
 
 export default function ContactPageContent() {

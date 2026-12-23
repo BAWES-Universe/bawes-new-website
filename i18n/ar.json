@@ -3649,7 +3649,9 @@
   "Drag the joystick on the screen to walk. Walk up to people to talk, the same as on a computer.": "اسحب عصا التحكم على الشاشة لتمشي. واقترب من الناس لتتحدث، كما على الحاسوب.",
   "Orbit on a phone": "‏Orbit على الهاتف",
   "Orbit has three tabs at the bottom of the screen: Home, Space and You.": "لـ Orbit ثلاثة تبويبات أسفل الشاشة: الرئيسية، والمكان، وأنت.",
-  "No guide page called ${slug}": "لا توجد صفحة دليل باسم ${slug}"
+  "No guide page called ${slug}": "لا توجد صفحة دليل باسم ${slug}",
+  "Hello from bawes.net": "مرحبًا من bawes.net",
+  "This page could not be found.": "هذه الصفحة غير موجودة."
  },
  "files": {
   "app/(en)/page.tsx": {
