@@ -5,6 +5,7 @@ import LanguageLink from '@/components/LanguageLink'
 import Image from 'next/image'
 import { useState, useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { useCampaignHref } from '@/lib/campaign'
 import { captureEnterUniverse, getCrossDomainUrl, UNIVERSE_URL } from '@/lib/posthog'
 
 interface DropdownItem {
@@ -119,9 +120,11 @@ const getViewAllText = (label: string) => {
 
 /** "Enter the Universe" with the same tracking as the buttons on the pages. */
 function EnterLink({ source, className, onNavigate }: { source: string; className: string; onNavigate?: () => void }) {
+  const href = useCampaignHref(UNIVERSE_URL)
+
   return (
     <a
-      href={UNIVERSE_URL}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
       onClick={(e) => {

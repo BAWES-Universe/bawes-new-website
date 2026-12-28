@@ -8,16 +8,16 @@ import { PartBuilders, PartCards, PartRelated, PartSteps } from '@/components/pa
 export const metadata: Metadata = {
   alternates: alternatesFor('/features/bot-tools'),
   title: 'Brick Tool Calling — MCP Integration',
-  description: 'Bricks interact with APIs and external tools through MCP. Generate images and video, research the web, and more, with approvals for anything that changes or sends.',
+  description: 'Bricks interact with APIs and external tools through MCP. Generate images and video, research the web, and more. You choose what runs right away and what asks first.',
   openGraph: {
     title: 'Brick Tool Calling — MCP Integration',
-    description: 'Bricks interact with APIs and external tools through MCP. Generate images and video, research the web, and more, with approvals for anything that changes or sends.',
+    description: 'Bricks interact with APIs and external tools through MCP. Generate images and video, research the web, and more. You choose what runs right away and what asks first.',
     type: 'website',
     images: [SOCIAL_IMAGE],
   },
   twitter: {
     title: 'Brick Tool Calling — MCP Integration',
-    description: 'Bricks interact with APIs and external tools through MCP. Generate images and video, research the web, and more, with approvals for anything that changes or sends.',
+    description: 'Bricks interact with APIs and external tools through MCP. Generate images and video, research the web, and more. You choose what runs right away and what asks first.',
     card: 'summary_large_image',
     images: [SOCIAL_IMAGE],
   },
@@ -60,9 +60,9 @@ export default function BotToolsPage() {
 
       <PartCards
         eyebrow="You stay in charge"
-        title="A Brick that asks before it acts"
+        title="You decide when it asks"
         cards={[
-          { icon: "fact_check", title: "Asking for approvals", text: "Before a Brick changes, deletes or sends, it shows a card and waits for your OK. No answer means nothing is done.", more: { label: "Residents ask first", href: "/guide/residents-ask-first" } },
+          { icon: "fact_check", title: "Asking for approvals", text: "When a tool is set to ask first, the Brick shows a card and waits for your OK. No answer means nothing is done.", more: { label: "Residents ask first", href: "/guide/residents-ask-first" } },
           { icon: "shield_person", title: "Who may ask for what", text: "Choose who can have the Brick change things, and who can have it delete or send." },
           { icon: "visibility", title: "Show tool calls", text: "Show the names of the tools a Brick uses in the chat, or keep them hidden." },
           { icon: "description", title: "Files in, media out", text: "Bricks also read the files you send and deliver what their tools make.", more: { label: "Brick file parsing", href: "/features/bot-file-parsing" } },

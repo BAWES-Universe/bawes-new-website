@@ -176,7 +176,7 @@ export default function FeaturesOverviewPage() {
           <FeatureCard href="/mcp-integration" icon="hub" title="Server Management" desc="Add, test and remove Model Context Protocol servers for each Brick." />
           <FeatureCard href="/mcp-integration" icon="key" title="Auth Protocols" desc="Support for OAuth, Bearer, and API Key authentication for secure MCP connections." />
           <FeatureCard href="/mcp-integration" icon="visibility" title="Tool calls in chat" desc="Show the names of the tools a Brick uses in the chat, or keep them hidden." />
-          <FeatureCard href="/mcp-integration" icon="lock" title="Approvals" desc="A Brick asks first before it changes, deletes or sends anything with a tool." />
+          <FeatureCard href="/mcp-integration" icon="lock" title="Approvals" desc="You choose what a Brick does right away and what it asks first." />
           <FeatureCard href="/workadventure-fork" icon="terminal" title="WorkAdventure Fork" desc="Universe is built on WorkAdventure, the open source project for walk-around spaces." />
         </div>
       </section>

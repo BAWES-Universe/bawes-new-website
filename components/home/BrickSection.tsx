@@ -7,7 +7,7 @@ import { Avatar, Brick } from './sprites'
 
 const ABILITIES: { title: string; body: string }[] = [
   { title: 'Chat or call', body: 'Message it, or call it and talk out loud.' },
-  { title: 'Uses your Apps', body: 'Connect the Apps you already use. It asks before it changes anything.' },
+  { title: 'Uses your Apps', body: 'Connect the Apps you already use. You choose when it asks first.' },
   { title: 'Remembers', body: 'It keeps what matters, and you can see it and remove it.' },
   { title: 'Keeps going', body: 'Give it a reminder, a daily briefing or a goal. It works while you are away.' },
   { title: 'Has a computer', body: 'For bigger jobs it gets its own computer, and you can watch it work.' },
@@ -91,7 +91,7 @@ export default function BrickSection() {
             <small>Here, ready</small>
           </div>
         </div>
-        <div className="uh-msg uh-me">Build a sign-up page for Friday game night and put it on my calendar.</div>
+        <div className="uh-msg uh-me">Make an invite page for Friday game night and add the event to my calendar.</div>
         <div className="uh-msg uh-it">On it.</div>
         <div className="uh-steps">Building the app · asking Google Calendar · 4 steps</div>
         <div className="uh-acard">
@@ -105,7 +105,7 @@ export default function BrickSection() {
             </div>
           </div>
         </div>
-        <div className="uh-msg uh-it">Done. The event is on your calendar. Want me to remind everyone on Friday?</div>
+        <div className="uh-msg uh-it">Done. The event is on your calendar. Want me to remind you on Friday?</div>
         <div className="uh-msg uh-me">Yes please.</div>
       </div>
 

@@ -4,6 +4,8 @@
 
 import React from 'react';
 import PageHero from '@/components/page/PageHero'
+import { useCampaignHref } from '@/lib/campaign'
+import { UNIVERSE_URL } from '@/lib/posthog'
 
 /** Opens the visitor's own email with everything they typed, addressed to us. */
 function openAsEmail(e: React.FormEvent<HTMLFormElement>) {
@@ -15,6 +17,8 @@ function openAsEmail(e: React.FormEvent<HTMLFormElement>) {
 }
 
 export default function ContactPageContent() {
+  const universeHref = useCampaignHref(UNIVERSE_URL)
+
   return (
     <main className="pt-20 pb-section-padding-v max-w-container-max mx-auto px-margin-mobile md:px-gutter">
       <PageHero
@@ -78,7 +82,7 @@ export default function ContactPageContent() {
             <p className="text-text-secondary mb-8 font-body-md">
               Our residents and team are in Universe daily. If you&apos;re already inside, ask a resident for help or look for a team member. We&apos;re happy to assist with anything — setup, custom use cases, deployment, or just a chat.
             </p>
-            <a href="https://universe.bawes.net" target="_blank" rel="noopener noreferrer" className="w-full bg-gradient-to-r from-[#a078ff] to-[#d0bcff] text-on-primary-container px-6 py-3 rounded-full font-bold active:scale-95 transition-transform shadow-lg inline-block text-center">
+            <a href={universeHref} target="_blank" rel="noopener noreferrer" className="w-full bg-gradient-to-r from-[#a078ff] to-[#d0bcff] text-on-primary-container px-6 py-3 rounded-full font-bold active:scale-95 transition-transform shadow-lg inline-block text-center">
               Enter the Universe
             </a>
           </div>
