@@ -43,7 +43,7 @@ export default function UseCaseCommercePageContent() {
           <>Universe does not replace your commerce tools and does not take payments for you. It gives them a place people can walk into.</>,
           <>Sell with the shop, ticket or subscription tool you already use. Then give the buyer a role in Orbit, and that role opens the right rooms.</>,
           <>Your Brick can also make a page that takes a payment through your own payment service. The buyer pays on that service’s own page.</>,
-          <>Bricks can use tools over MCP, so a Brick can look things up in the systems you connect. It asks first before it changes or sends anything.</>,
+          <>Bricks can use tools over MCP, so a Brick can look things up in the systems you connect. You choose what it does right away and what it asks first.</>,
         ]}
         facts={[
           ["Payments", "In your own tools"],

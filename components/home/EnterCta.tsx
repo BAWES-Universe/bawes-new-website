@@ -1,12 +1,15 @@
 'use client'
 
+import { useCampaignHref } from '@/lib/campaign'
 import { captureEnterUniverse, getCrossDomainUrl, UNIVERSE_URL } from '@/lib/posthog'
 
 /** The main "Enter the Universe" button, in the brand's pill style. */
 export default function EnterCta({ source, className = '', onEnter }: { source: string; className?: string; onEnter?: () => void }) {
+  const href = useCampaignHref(UNIVERSE_URL)
+
   return (
     <a
-      href={UNIVERSE_URL}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
       onClick={(e) => {

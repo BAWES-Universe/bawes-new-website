@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import { useCampaignHref } from '@/lib/campaign'
 import { captureEnterUniverse, getCrossDomainUrl, UNIVERSE_URL } from '@/lib/posthog'
 
 interface Props {
@@ -17,9 +18,11 @@ interface Props {
  * identity hash is generated.
  */
 export default function EnterUniverseButton({ source, children }: Props) {
+  const href = useCampaignHref(UNIVERSE_URL)
+
   return (
     <motion.a
-      href={UNIVERSE_URL}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
       onClick={(e: React.MouseEvent) => {

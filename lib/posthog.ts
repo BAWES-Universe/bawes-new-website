@@ -1,4 +1,5 @@
 import posthog from 'posthog-js'
+import { withCampaignTags } from './campaign'
 
 const POSTHOG_KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY
 
@@ -9,16 +10,17 @@ export const UNIVERSE_URL = 'https://universe.bawes.net'
 
 /**
  * Returns a URL with distinct_id and session_id appended as URL hash,
- * so universe.bawes.net can continue tracking the same user journey.
+ * so universe.bawes.net can continue tracking the same user journey. The visit's campaign tags go in the query.
  */
 export function getCrossDomainUrl(targetUrl: string): string {
-  if (!POSTHOG_KEY || typeof window === 'undefined') return targetUrl
+  const taggedUrl = withCampaignTags(targetUrl)
+  if (!POSTHOG_KEY || typeof window === 'undefined') return taggedUrl
 
   const distinctId = posthog.get_distinct_id()
   const sessionId = posthog.get_session_id?.() || ''
 
   const hash = `#distinct_id=${encodeURIComponent(distinctId)}&session_id=${encodeURIComponent(sessionId)}`
-  const baseUrl = targetUrl.split('#')[0]
+  const baseUrl = taggedUrl.split('#')[0]
   return `${baseUrl}${hash}`
 }
 
