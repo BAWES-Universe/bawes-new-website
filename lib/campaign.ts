@@ -9,7 +9,7 @@ const KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_conte
 const MAX_LENGTH = 100
 const STORE = 'campaign_tags'
 
-/* Keeps the tags between pages when the browser blocks storage. */
+/* The latest tags seen since the page loaded. Used before storage, which may be blocked or fail to take a write. */
 let memory = ''
 
 /** Only the known keys, each cut to a safe length, encoded. */
@@ -34,10 +34,11 @@ function campaignTags(): string {
     } catch {}
     return arrived
   }
+  if (memory) return memory
   try {
-    return pick(window.sessionStorage.getItem(STORE) || '') || memory
+    return pick(window.sessionStorage.getItem(STORE) || '')
   } catch {
-    return memory
+    return ''
   }
 }
 
